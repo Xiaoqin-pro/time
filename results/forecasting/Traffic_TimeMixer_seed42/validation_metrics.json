@@ -1,0 +1,13 @@
+{
+  "dataset": "Traffic",
+  "model": "TimeMixer",
+  "seed": 42,
+  "best_epoch": 30,
+  "validation_windows": 1661,
+  "mse_original_scale": 0.0011234520934522152,
+  "mae_original_scale": 0.01651628129184246,
+  "nmse": 0.5502393841743469,
+  "nmae": 0.3662463426589966,
+  "mse_scaled": 0.5502393841743469,
+  "inference_ms_per_window": 0.5930815001950789
+}

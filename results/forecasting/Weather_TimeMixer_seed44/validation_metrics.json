@@ -1,0 +1,13 @@
+{
+  "dataset": "Weather",
+  "model": "TimeMixer",
+  "seed": 44,
+  "best_epoch": 30,
+  "validation_windows": 5175,
+  "mse_original_scale": 7666.07421875,
+  "mae_original_scale": 26.779499053955078,
+  "nmse": 0.465545117855072,
+  "nmae": 0.3206943869590759,
+  "mse_scaled": 0.465545117855072,
+  "inference_ms_per_window": 0.0453278001235879
+}

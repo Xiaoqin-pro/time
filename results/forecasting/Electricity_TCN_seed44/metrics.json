@@ -1,0 +1,22 @@
+{
+  "dataset": "Electricity",
+  "model": "TCN",
+  "seed": 44,
+  "device": "cuda",
+  "parameter_count": 2196512,
+  "source_code_commit": "unknown",
+  "best_epoch": 28,
+  "epochs_trained": 38,
+  "best_validation_mse_scaled": 0.2606937852862504,
+  "validation_mse_original_scale": 7000793.0,
+  "validation_mae_original_scale": 313.9327087402344,
+  "validation_nmse": 0.26069363951683044,
+  "validation_nmae": 0.36279794573783875,
+  "validation_inference_ms_per_window": 0.31370808677670753,
+  "test_mse_original_scale": 9910834.0,
+  "test_mae_original_scale": 375.1853942871094,
+  "test_inference_ms_per_window": 0.40129421221133815,
+  "test_windows": 5165,
+  "test_targets": 495840,
+  "checkpoint": "checkpoints/Electricity_TCN_seed44.pt"
+}

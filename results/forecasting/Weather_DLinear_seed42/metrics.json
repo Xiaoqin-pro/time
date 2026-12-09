@@ -1,0 +1,22 @@
+{
+  "dataset": "Weather",
+  "model": "DLinear",
+  "seed": 42,
+  "device": "cuda",
+  "parameter_count": 18624,
+  "source_code_commit": "62a9f3a5d13657215dbaee58fbedb46d5300af0a",
+  "best_epoch": 82,
+  "epochs_trained": 92,
+  "best_validation_mse_scaled": 0.4968987346472947,
+  "validation_mse_original_scale": 7958.4853515625,
+  "validation_mae_original_scale": 30.867565155029297,
+  "validation_nmse": 0.49689871072769165,
+  "validation_nmae": 0.3670946955680847,
+  "validation_inference_ms_per_window": 0.04045227053237782,
+  "test_mse_original_scale": 3889.05615234375,
+  "test_mae_original_scale": 23.24160385131836,
+  "test_inference_ms_per_window": 0.03349182305599651,
+  "test_windows": 10444,
+  "test_targets": 1002624,
+  "checkpoint": "checkpoints\\Weather_DLinear_seed42.pt"
+}

@@ -1,0 +1,22 @@
+{
+  "dataset": "ETTm2",
+  "model": "DLinear",
+  "seed": 44,
+  "device": "cuda",
+  "parameter_count": 18624,
+  "source_code_commit": "62a9f3a5d13657215dbaee58fbedb46d5300af0a",
+  "best_epoch": 77,
+  "epochs_trained": 87,
+  "best_validation_mse_scaled": 0.13330947451570624,
+  "validation_mse_original_scale": 9.003353118896484,
+  "validation_mae_original_scale": 1.996155023574829,
+  "validation_nmse": 0.133309468626976,
+  "validation_nmae": 0.25886446237564087,
+  "validation_inference_ms_per_window": 0.036651396060910654,
+  "test_mse_original_scale": 12.581049919128418,
+  "test_mae_original_scale": 2.23531174659729,
+  "test_inference_ms_per_window": 0.041116061268875646,
+  "test_windows": 11425,
+  "test_targets": 1096800,
+  "checkpoint": "checkpoints\\ETTm2_DLinear_seed44.pt"
+}

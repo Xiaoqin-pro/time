@@ -1,0 +1,22 @@
+{
+  "dataset": "ETTm2",
+  "model": "PatchTST",
+  "seed": 44,
+  "device": "cuda",
+  "parameter_count": 548960,
+  "source_code_commit": "62a9f3a5d13657215dbaee58fbedb46d5300af0a",
+  "best_epoch": 24,
+  "epochs_trained": 30,
+  "best_validation_mse_scaled": 0.1276904405121991,
+  "validation_mse_original_scale": 8.823214530944824,
+  "validation_mae_original_scale": 1.918630838394165,
+  "validation_nmse": 0.12769043445587158,
+  "validation_nmae": 0.24716471135616302,
+  "validation_inference_ms_per_window": 0.09381285776879386,
+  "test_mse_original_scale": 12.327446937561035,
+  "test_mae_original_scale": 2.089954137802124,
+  "test_inference_ms_per_window": 0.08937616630292271,
+  "test_windows": 11425,
+  "test_targets": 1096800,
+  "checkpoint": "checkpoints\\ETTm2_PatchTST_seed44.pt"
+}

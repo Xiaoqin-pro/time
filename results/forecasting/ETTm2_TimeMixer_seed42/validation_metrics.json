@@ -1,0 +1,13 @@
+{
+  "dataset": "ETTm2",
+  "model": "TimeMixer",
+  "seed": 42,
+  "best_epoch": 30,
+  "validation_windows": 11425,
+  "mse_original_scale": 9.172647476196289,
+  "mae_original_scale": 1.9558887481689453,
+  "nmse": 0.13142937421798706,
+  "nmae": 0.2501860558986664,
+  "mse_scaled": 0.13142935931682587,
+  "inference_ms_per_window": 0.027480346417661828
+}

@@ -1,0 +1,13 @@
+{
+  "dataset": "Traffic",
+  "model": "DLinear",
+  "seed": 43,
+  "best_epoch": 100,
+  "validation_windows": 1661,
+  "mse_original_scale": 0.0011331286514177918,
+  "mae_original_scale": 0.017350804060697556,
+  "nmse": 0.5695576071739197,
+  "nmae": 0.3866627812385559,
+  "mse_scaled": 0.5695576071739197,
+  "inference_ms_per_window": 0.9237115606688039
+}

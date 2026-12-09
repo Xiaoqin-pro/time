@@ -1,0 +1,13 @@
+{
+  "dataset": "Weather",
+  "model": "iTransformer",
+  "seed": 43,
+  "best_epoch": 30,
+  "validation_windows": 5175,
+  "mse_original_scale": 5666.6103515625,
+  "mae_original_scale": 22.50062370300293,
+  "nmse": 0.43427544832229614,
+  "nmae": 0.296908438205719,
+  "mse_scaled": 0.43427544832229614,
+  "inference_ms_per_window": 0.05907358970619054
+}

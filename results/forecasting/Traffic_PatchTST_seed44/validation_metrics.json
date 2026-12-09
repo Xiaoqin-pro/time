@@ -1,0 +1,13 @@
+{
+  "dataset": "Traffic",
+  "model": "PatchTST",
+  "seed": 44,
+  "best_epoch": 30,
+  "validation_windows": 1661,
+  "mse_original_scale": 0.0008156237308867276,
+  "mae_original_scale": 0.013166281394660473,
+  "nmse": 0.42708852887153625,
+  "nmae": 0.2933275103569031,
+  "mse_scaled": 0.42708852887153625,
+  "inference_ms_per_window": 2.2963178456210898
+}

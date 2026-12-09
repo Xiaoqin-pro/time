@@ -1,0 +1,19 @@
+dataset,model,seed,run_name,config,batch_size_override,amp_requested,status,error,effective_batch_size,effective_amp,allow_tf32,cudnn_benchmark,source_code_revision
+ETTh2,iTransformer,42,ETTh2_iTransformer_seed42,configs/baselines/etth2_itransformer.json,,True,trained,,64,True,True,True,unknown
+ETTh2,iTransformer,43,ETTh2_iTransformer_seed43,configs/baselines/etth2_itransformer.json,,True,trained,,64,True,True,True,unknown
+ETTh2,iTransformer,44,ETTh2_iTransformer_seed44,configs/baselines/etth2_itransformer.json,,True,trained,,64,True,True,True,unknown
+ETTh2,TimeMixer,42,ETTh2_TimeMixer_seed42,configs/baselines/etth2_timemixer.json,,True,trained,,128,True,True,True,unknown
+ETTh2,TimeMixer,43,ETTh2_TimeMixer_seed43,configs/baselines/etth2_timemixer.json,,True,trained,,128,True,True,True,unknown
+ETTh2,TimeMixer,44,ETTh2_TimeMixer_seed44,configs/baselines/etth2_timemixer.json,,True,trained,,128,True,True,True,unknown
+ETTm2,iTransformer,42,ETTm2_iTransformer_seed42,configs/baselines/ettm2_itransformer.json,,True,trained,,64,True,True,True,unknown
+ETTm2,iTransformer,43,ETTm2_iTransformer_seed43,configs/baselines/ettm2_itransformer.json,,True,failed,exit_code=0; see logs/ETTm2_iTransformer_seed43_console.log,64,True,True,True,unknown
+ETTm2,iTransformer,44,ETTm2_iTransformer_seed44,configs/baselines/ettm2_itransformer.json,,True,failed,exit_code=0; see logs/ETTm2_iTransformer_seed44_console.log,64,True,True,True,unknown
+ETTm2,TimeMixer,42,ETTm2_TimeMixer_seed42,configs/baselines/ettm2_timemixer.json,,True,failed,exit_code=0; see logs/ETTm2_TimeMixer_seed42_console.log,128,True,True,True,unknown
+ETTm2,TimeMixer,43,ETTm2_TimeMixer_seed43,configs/baselines/ettm2_timemixer.json,,True,failed,exit_code=0; see logs/ETTm2_TimeMixer_seed43_console.log,128,True,True,True,unknown
+ETTm2,TimeMixer,44,ETTm2_TimeMixer_seed44,configs/baselines/ettm2_timemixer.json,,True,failed,exit_code=0; see logs/ETTm2_TimeMixer_seed44_console.log,128,True,True,True,unknown
+Electricity,iTransformer,42,Electricity_iTransformer_seed42,configs/baselines/electricity_itransformer.json,,True,failed,exit_code=0; see logs/Electricity_iTransformer_seed42_console.log,64,True,True,True,unknown
+Electricity,iTransformer,43,Electricity_iTransformer_seed43,configs/baselines/electricity_itransformer.json,,True,failed,exit_code=0; see logs/Electricity_iTransformer_seed43_console.log,64,True,True,True,unknown
+Electricity,iTransformer,44,Electricity_iTransformer_seed44,configs/baselines/electricity_itransformer.json,,True,failed,exit_code=0; see logs/Electricity_iTransformer_seed44_console.log,64,True,True,True,unknown
+Electricity,TimeMixer,42,Electricity_TimeMixer_seed42,configs/baselines/electricity_timemixer.json,,True,failed,exit_code=0; see logs/Electricity_TimeMixer_seed42_console.log,128,True,True,True,unknown
+Electricity,TimeMixer,43,Electricity_TimeMixer_seed43,configs/baselines/electricity_timemixer.json,,True,failed,exit_code=0; see logs/Electricity_TimeMixer_seed43_console.log,128,True,True,True,unknown
+Electricity,TimeMixer,44,Electricity_TimeMixer_seed44,configs/baselines/electricity_timemixer.json,,True,failed,exit_code=0; see logs/Electricity_TimeMixer_seed44_console.log,128,True,True,True,unknown

@@ -1,0 +1,22 @@
+{
+  "dataset": "Electricity",
+  "model": "DLinear",
+  "seed": 43,
+  "device": "cuda",
+  "parameter_count": 18624,
+  "source_code_commit": "62a9f3a5d13657215dbaee58fbedb46d5300af0a",
+  "best_epoch": 100,
+  "epochs_trained": 100,
+  "best_validation_mse_scaled": 0.17318816149991284,
+  "validation_mse_original_scale": 1838327.75,
+  "validation_mae_original_scale": 177.87464904785156,
+  "validation_nmse": 0.17318814992904663,
+  "validation_nmae": 0.25298094749450684,
+  "validation_inference_ms_per_window": 0.17566259361302078,
+  "test_mse_original_scale": 5585519.0,
+  "test_mae_original_scale": 233.87692260742188,
+  "test_inference_ms_per_window": 0.1459168635028354,
+  "test_windows": 5165,
+  "test_targets": 495840,
+  "checkpoint": "checkpoints\\Electricity_DLinear_seed43.pt"
+}

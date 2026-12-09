@@ -1,0 +1,13 @@
+{
+  "dataset": "Electricity",
+  "model": "TimeMixer",
+  "seed": 44,
+  "best_epoch": 30,
+  "validation_windows": 2537,
+  "mse_original_scale": 1861423.5,
+  "mae_original_scale": 182.54214477539062,
+  "nmse": 0.18171106278896332,
+  "nmae": 0.26438194513320923,
+  "mse_scaled": 0.18171106278896332,
+  "inference_ms_per_window": 0.23815830692995427
+}

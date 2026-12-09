@@ -1,0 +1,49 @@
+{
+  "dataset": "Weather",
+  "model": "DLinear",
+  "features": "M",
+  "target": "all",
+  "seq_len": 96,
+  "pred_len": 96,
+  "batch_size": 16,
+  "epochs": 100,
+  "patience": 10,
+  "learning_rate": 0.0001,
+  "loss": "MSE",
+  "optimizer": "Adam",
+  "moving_avg": 25,
+  "individual": false,
+  "seed": 43,
+  "device": "auto",
+  "shuffle_train_windows": false,
+  "split": {
+    "train_ratio": 0.7,
+    "val_ratio": 0.1,
+    "test_ratio": 0.2
+  },
+  "device_used": "cuda",
+  "config_path": "configs\\baselines\\weather_dlinear.json",
+  "row_boundaries": {
+    "train_end": 36886,
+    "validation_end": 42156,
+    "test_end": 52695
+  },
+  "unused_rows_after_official_test_split": 0,
+  "scaler_fit_rows": 36886,
+  "preprocessing": {
+    "duplicate_timestamps_removed": 1,
+    "OT_sentinel_rows": 50,
+    "OT_input_fill": "causal forward-fill from previous valid observation",
+    "forecast_targets": "exclude any window whose target horizon contains an OT sentinel",
+    "timestamp_alignment": "sort by timestamp, keep first duplicate, retain remaining row order without resampling",
+    "irregular_intervals_after_deduplication": 1
+  },
+  "window_counts": {
+    "train": 36455,
+    "validation": 5175,
+    "test": 10444
+  },
+  "parameter_count": 18624,
+  "source_code_commit": "62a9f3a5d13657215dbaee58fbedb46d5300af0a",
+  "source_config": "configs\\baselines\\weather_dlinear.json"
+}

@@ -1,0 +1,19 @@
+{
+  "dataset": "ETTm2",
+  "model": "SegRNN",
+  "features": "M",
+  "target": "all",
+  "seq_len": 96,
+  "pred_len": 96,
+  "batch_size": 256,
+  "epochs": 30,
+  "patience": 8,
+  "learning_rate": 0.001,
+  "loss": "MSE",
+  "optimizer": "Adam",
+  "seed": 42,
+  "device": "auto",
+  "shuffle_train_windows": false,
+  "split": {"train_months": 12, "validation_months": 4, "test_months": 4, "samples_per_month": 2880},
+  "model_config": {"seg_len": 12, "hidden_dim": 64, "dropout": 0.1, "revin": true}
+}

@@ -1,0 +1,4 @@
+dataset,model,seed,run_name,config,batch_size_override,amp_requested,status,error,effective_batch_size,effective_amp,allow_tf32,cudnn_benchmark,source_code_revision
+ETTm2,TimeMixer,42,ETTm2_TimeMixer_seed42,configs/baselines/ettm2_timemixer.json,,True,trained,,128,True,True,True,unknown
+ETTm2,TimeMixer,43,ETTm2_TimeMixer_seed43,configs/baselines/ettm2_timemixer.json,,True,trained,,128,True,True,True,unknown
+ETTm2,TimeMixer,44,ETTm2_TimeMixer_seed44,configs/baselines/ettm2_timemixer.json,,True,trained,,128,True,True,True,unknown

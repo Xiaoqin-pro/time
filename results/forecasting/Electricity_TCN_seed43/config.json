@@ -1,0 +1,55 @@
+{
+  "dataset": "Electricity",
+  "model": "TCN",
+  "features": "M",
+  "target": "all",
+  "seq_len": 96,
+  "pred_len": 96,
+  "batch_size": 256,
+  "epochs": 40,
+  "patience": 10,
+  "learning_rate": 0.001,
+  "loss": "MSE",
+  "optimizer": "Adam",
+  "seed": 43,
+  "device": "auto",
+  "shuffle_train_windows": false,
+  "split": {
+    "train_ratio": 0.7,
+    "val_ratio": 0.1,
+    "test_ratio": 0.2
+  },
+  "model_config": {
+    "channels": [
+      64,
+      64,
+      64,
+      64,
+      64
+    ],
+    "kernel_size": 3,
+    "dropout": 0.2
+  },
+  "num_workers": 16,
+  "device_used": "cuda",
+  "config_path": "configs/baselines/electricity_tcn.json",
+  "row_boundaries": {
+    "train_end": 18412,
+    "validation_end": 21044,
+    "test_end": 26304
+  },
+  "unused_rows_after_official_test_split": 0,
+  "scaler_fit_rows": 18412,
+  "preprocessing": {
+    "rule": "no dataset-specific correction"
+  },
+  "window_counts": {
+    "train": 18221,
+    "validation": 2537,
+    "test": 5165
+  },
+  "parameter_count": 2196512,
+  "source_code_commit": "unknown",
+  "source_config": "configs/baselines/electricity_tcn.json",
+  "amp": false
+}

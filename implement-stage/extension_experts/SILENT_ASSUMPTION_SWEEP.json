@@ -1,0 +1,52 @@
+{
+  "review_independence": "same-family",
+  "acceptance_status": "provisional",
+  "undeclared": [
+    {
+      "site": "experiments/forecasting/run_expert_expansion.py:39-52",
+      "decision": "A run was considered resumable when only dataset, model, seed, and selected files matched.",
+      "why_it_matters": "A later invocation with a different batch size, AMP setting, or model config could be reported as reused.",
+      "class": "semantic"
+    },
+    {
+      "site": "experiments/forecasting/run_expert_expansion.py:16-23,43,110",
+      "decision": "Completion did not require prediction caches.",
+      "why_it_matters": "Admission analysis needs validation and test predictions.",
+      "class": "interface"
+    },
+    {
+      "site": "experiments/forecasting/train_forecast.py:229-235",
+      "decision": "The recorded source revision used git HEAD without recording dirty tracked changes.",
+      "why_it_matters": "New model code could be attributed to an older clean commit.",
+      "class": "semantic"
+    },
+    {
+      "site": "configs/random_seeds.json:3-6",
+      "decision": "The shared baseline seed list is globally 42-44 rather than 42-46.",
+      "why_it_matters": "The broader baseline population changes while archived 45/46 results remain.",
+      "class": "semantic"
+    },
+    {
+      "site": "configs/baselines/traffic_patchtst.json:8",
+      "decision": "The existing Traffic PatchTST batch size was changed from 16 to 8.",
+      "why_it_matters": "The source baseline config no longer matched the completed experiment.",
+      "class": "semantic"
+    }
+  ],
+  "stale_rows": [
+    {
+      "id": "A-002",
+      "stated": "Reuse train_forecast.run unchanged.",
+      "actual": "The shared runner and both new models use RevIN.",
+      "class": "semantic"
+    },
+    {
+      "id": "A-008",
+      "stated": "Mixed precision is disabled by default.",
+      "actual": "CUDA runs also enable TF32 and cuDNN benchmark while recording amp=false.",
+      "class": "semantic"
+    }
+  ],
+  "semantic_undeclared": 4,
+  "verdict": "gaps"
+}

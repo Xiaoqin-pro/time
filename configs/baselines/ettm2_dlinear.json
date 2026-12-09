@@ -1,0 +1,25 @@
+{
+  "dataset": "ETTm2",
+  "model": "DLinear",
+  "features": "M",
+  "target": "all",
+  "seq_len": 96,
+  "pred_len": 96,
+  "batch_size": 16,
+  "epochs": 100,
+  "patience": 10,
+  "learning_rate": 0.0001,
+  "loss": "MSE",
+  "optimizer": "Adam",
+  "moving_avg": 25,
+  "individual": false,
+  "seed": 42,
+  "device": "auto",
+  "shuffle_train_windows": false,
+  "split": {
+    "train_months": 12,
+    "validation_months": 4,
+    "test_months": 4,
+    "samples_per_month": 2880
+  }
+}

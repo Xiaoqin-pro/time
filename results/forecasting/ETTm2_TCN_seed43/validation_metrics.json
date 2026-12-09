@@ -1,0 +1,13 @@
+{
+  "dataset": "ETTm2",
+  "model": "TCN",
+  "seed": 43,
+  "best_epoch": 19,
+  "validation_windows": 11425,
+  "mse_original_scale": 18.97937774658203,
+  "mae_original_scale": 3.066092014312744,
+  "nmse": 0.33679673075675964,
+  "nmae": 0.4125801920890808,
+  "mse_scaled": 0.33679673075675964,
+  "inference_ms_per_window": 0.11410671334939905
+}

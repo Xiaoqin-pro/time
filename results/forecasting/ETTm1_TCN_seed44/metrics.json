@@ -1,0 +1,22 @@
+{
+  "dataset": "ETTm1",
+  "model": "TCN",
+  "seed": 44,
+  "device": "cuda",
+  "parameter_count": 156768,
+  "source_code_commit": "62a9f3a5d13657215dbaee58fbedb46d5300af0a",
+  "best_epoch": 11,
+  "epochs_trained": 21,
+  "best_validation_mse_scaled": 0.9331334171044748,
+  "validation_mse_original_scale": 11.095616340637207,
+  "validation_mae_original_scale": 2.085508108139038,
+  "validation_nmse": 0.9331334233283997,
+  "validation_nmae": 0.6558640599250793,
+  "validation_inference_ms_per_window": 0.12415717286618194,
+  "test_mse_original_scale": 16.960670471191406,
+  "test_mae_original_scale": 2.669227361679077,
+  "test_inference_ms_per_window": 0.12183298905919096,
+  "test_windows": 11425,
+  "test_targets": 1096800,
+  "checkpoint": "checkpoints\\ETTm1_TCN_seed44.pt"
+}

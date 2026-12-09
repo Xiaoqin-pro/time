@@ -1,0 +1,18 @@
+{
+  "dataset": "ETTh1",
+  "model": "DLinear",
+  "seed": 44,
+  "device": "cuda",
+  "best_epoch": 100,
+  "epochs_trained": 100,
+  "best_validation_mse_scaled": 0.6644079005268788,
+  "test_mse_original_scale": 8.425061225891113,
+  "test_mae_original_scale": 1.4622267484664917,
+  "test_windows": 2785,
+  "test_targets": 267360,
+  "checkpoint": "checkpoints\\ETTh1_DLinear_seed44.pt",
+  "parameter_count": 18624,
+  "source_code_commit": "d7f5056",
+  "validation_inference_ms_per_window": 0.027233357270602707,
+  "test_inference_ms_per_window": null
+}

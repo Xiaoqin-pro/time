@@ -1,0 +1,10 @@
+dataset,model,seed,run_name,config,batch_size_override,amp_requested,status,error,effective_batch_size,effective_amp,allow_tf32,cudnn_benchmark,source_code_revision
+Weather,SegRNN,42,Weather_SegRNN_seed42,configs/baselines/weather_segrnn.json,,True,trained,,128,True,True,True,unknown
+Weather,SegRNN,43,Weather_SegRNN_seed43,configs/baselines/weather_segrnn.json,,True,trained,,128,True,True,True,unknown
+Weather,SegRNN,44,Weather_SegRNN_seed44,configs/baselines/weather_segrnn.json,,True,trained,,128,True,True,True,unknown
+Electricity,SegRNN,42,Electricity_SegRNN_seed42,configs/baselines/electricity_segrnn.json,,True,trained,,64,True,True,True,unknown
+Electricity,SegRNN,43,Electricity_SegRNN_seed43,configs/baselines/electricity_segrnn.json,,True,trained,,64,True,True,True,unknown
+Electricity,SegRNN,44,Electricity_SegRNN_seed44,configs/baselines/electricity_segrnn.json,,True,trained,,64,True,True,True,unknown
+Traffic,SegRNN,42,Traffic_SegRNN_seed42,configs/baselines/traffic_segrnn.json,,True,reused,,64,True,True,True,unknown
+Traffic,SegRNN,43,Traffic_SegRNN_seed43,configs/baselines/traffic_segrnn.json,,True,reused,,64,True,True,True,unknown
+Traffic,SegRNN,44,Traffic_SegRNN_seed44,configs/baselines/traffic_segrnn.json,,True,failed,exit_code=-15; see logs/Traffic_SegRNN_seed44_console.log,64,True,True,True,unknown

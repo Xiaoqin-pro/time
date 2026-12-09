@@ -1,0 +1,81 @@
+dataset,model,seed,status,run_name,config,code_revision,reuse_note
+ETTh1,DLinear,42,reused,ETTh1_DLinear_seed42,configs\baselines\etth1_dlinear.json,d7f5056,settings and ETTh1 training path match the archived run
+ETTh1,DLinear,43,reused,ETTh1_DLinear_seed43,configs\baselines\etth1_dlinear.json,d7f5056,settings and ETTh1 training path match the archived run
+ETTh1,DLinear,44,reused,ETTh1_DLinear_seed44,configs\baselines\etth1_dlinear.json,d7f5056,settings and ETTh1 training path match the archived run
+ETTh1,DLinear,45,reused,ETTh1_DLinear_seed45,configs\baselines\etth1_dlinear.json,recorded-in-run-config,complete matching run
+ETTh1,DLinear,46,reused,ETTh1_DLinear_seed46,configs\baselines\etth1_dlinear.json,recorded-in-run-config,complete matching run
+ETTh1,PatchTST,42,reused,ETTh1_PatchTST_seed42,configs\baselines\etth1_patchtst.json,d7f5056,settings and ETTh1 training path match the archived run
+ETTh1,PatchTST,43,reused,ETTh1_PatchTST_seed43,configs\baselines\etth1_patchtst.json,d7f5056,settings and ETTh1 training path match the archived run
+ETTh1,PatchTST,44,reused,ETTh1_PatchTST_seed44,configs\baselines\etth1_patchtst.json,d7f5056,settings and ETTh1 training path match the archived run
+ETTh1,PatchTST,45,reused,ETTh1_PatchTST_seed45,configs\baselines\etth1_patchtst.json,recorded-in-run-config,complete matching run
+ETTh1,PatchTST,46,reused,ETTh1_PatchTST_seed46,configs\baselines\etth1_patchtst.json,recorded-in-run-config,complete matching run
+ETTh1,TCN,42,reused,ETTh1_TCN_seed42,configs\baselines\etth1_tcn.json,d7f5056,settings and ETTh1 training path match the archived run
+ETTh1,TCN,43,reused,ETTh1_TCN_seed43,configs\baselines\etth1_tcn.json,d7f5056,settings and ETTh1 training path match the archived run
+ETTh1,TCN,44,reused,ETTh1_TCN_seed44,configs\baselines\etth1_tcn.json,d7f5056,settings and ETTh1 training path match the archived run
+ETTh1,TCN,45,reused,ETTh1_TCN_seed45,configs\baselines\etth1_tcn.json,recorded-in-run-config,complete matching run
+ETTh1,TCN,46,reused,ETTh1_TCN_seed46,configs\baselines\etth1_tcn.json,recorded-in-run-config,complete matching run
+ETTh2,DLinear,42,reused,ETTh2_DLinear_seed42,configs\baselines\etth2_dlinear.json,recorded-in-run-config,complete matching run
+ETTh2,DLinear,43,reused,ETTh2_DLinear_seed43,configs\baselines\etth2_dlinear.json,recorded-in-run-config,complete matching run
+ETTh2,DLinear,44,reused,ETTh2_DLinear_seed44,configs\baselines\etth2_dlinear.json,recorded-in-run-config,complete matching run
+ETTh2,DLinear,45,reused,ETTh2_DLinear_seed45,configs\baselines\etth2_dlinear.json,recorded-in-run-config,complete matching run
+ETTh2,DLinear,46,reused,ETTh2_DLinear_seed46,configs\baselines\etth2_dlinear.json,recorded-in-run-config,complete matching run
+ETTh2,PatchTST,42,reused,ETTh2_PatchTST_seed42,configs\baselines\etth2_patchtst.json,recorded-in-run-config,complete matching run
+ETTh2,PatchTST,43,reused,ETTh2_PatchTST_seed43,configs\baselines\etth2_patchtst.json,recorded-in-run-config,complete matching run
+ETTh2,PatchTST,44,reused,ETTh2_PatchTST_seed44,configs\baselines\etth2_patchtst.json,recorded-in-run-config,complete matching run
+ETTh2,PatchTST,45,reused,ETTh2_PatchTST_seed45,configs\baselines\etth2_patchtst.json,recorded-in-run-config,complete matching run
+ETTh2,PatchTST,46,reused,ETTh2_PatchTST_seed46,configs\baselines\etth2_patchtst.json,recorded-in-run-config,complete matching run
+ETTh2,TCN,42,reused,ETTh2_TCN_seed42,configs\baselines\etth2_tcn.json,recorded-in-run-config,complete matching run
+ETTh2,TCN,43,reused,ETTh2_TCN_seed43,configs\baselines\etth2_tcn.json,recorded-in-run-config,complete matching run
+ETTh2,TCN,44,reused,ETTh2_TCN_seed44,configs\baselines\etth2_tcn.json,recorded-in-run-config,complete matching run
+ETTh2,TCN,45,reused,ETTh2_TCN_seed45,configs\baselines\etth2_tcn.json,recorded-in-run-config,complete matching run
+ETTh2,TCN,46,reused,ETTh2_TCN_seed46,configs\baselines\etth2_tcn.json,recorded-in-run-config,complete matching run
+ETTm1,DLinear,42,reused,ETTm1_DLinear_seed42,configs\baselines\ettm1_dlinear.json,recorded-in-run-config,complete matching run
+ETTm1,DLinear,43,reused,ETTm1_DLinear_seed43,configs\baselines\ettm1_dlinear.json,recorded-in-run-config,complete matching run
+ETTm1,DLinear,44,reused,ETTm1_DLinear_seed44,configs\baselines\ettm1_dlinear.json,recorded-in-run-config,complete matching run
+ETTm1,DLinear,45,reused,ETTm1_DLinear_seed45,configs\baselines\ettm1_dlinear.json,recorded-in-run-config,complete matching run
+ETTm1,DLinear,46,reused,ETTm1_DLinear_seed46,configs\baselines\ettm1_dlinear.json,recorded-in-run-config,complete matching run
+ETTm1,PatchTST,42,reused,ETTm1_PatchTST_seed42,configs\baselines\ettm1_patchtst.json,recorded-in-run-config,complete matching run
+ETTm1,PatchTST,43,reused,ETTm1_PatchTST_seed43,configs\baselines\ettm1_patchtst.json,recorded-in-run-config,complete matching run
+ETTm1,PatchTST,44,reused,ETTm1_PatchTST_seed44,configs\baselines\ettm1_patchtst.json,recorded-in-run-config,complete matching run
+ETTm1,PatchTST,45,reused,ETTm1_PatchTST_seed45,configs\baselines\ettm1_patchtst.json,recorded-in-run-config,complete matching run
+ETTm1,PatchTST,46,reused,ETTm1_PatchTST_seed46,configs\baselines\ettm1_patchtst.json,recorded-in-run-config,complete matching run
+ETTm1,TCN,42,reused,ETTm1_TCN_seed42,configs\baselines\ettm1_tcn.json,recorded-in-run-config,complete matching run
+ETTm1,TCN,43,reused,ETTm1_TCN_seed43,configs\baselines\ettm1_tcn.json,recorded-in-run-config,complete matching run
+ETTm1,TCN,44,reused,ETTm1_TCN_seed44,configs\baselines\ettm1_tcn.json,recorded-in-run-config,complete matching run
+ETTm1,TCN,45,reused,ETTm1_TCN_seed45,configs\baselines\ettm1_tcn.json,recorded-in-run-config,complete matching run
+ETTm1,TCN,46,reused,ETTm1_TCN_seed46,configs\baselines\ettm1_tcn.json,recorded-in-run-config,complete matching run
+ETTm2,DLinear,42,reused,ETTm2_DLinear_seed42,configs\baselines\ettm2_dlinear.json,recorded-in-run-config,complete matching run
+ETTm2,DLinear,43,reused,ETTm2_DLinear_seed43,configs\baselines\ettm2_dlinear.json,recorded-in-run-config,complete matching run
+ETTm2,DLinear,44,reused,ETTm2_DLinear_seed44,configs\baselines\ettm2_dlinear.json,recorded-in-run-config,complete matching run
+ETTm2,DLinear,45,reused,ETTm2_DLinear_seed45,configs\baselines\ettm2_dlinear.json,recorded-in-run-config,complete matching run
+ETTm2,DLinear,46,reused,ETTm2_DLinear_seed46,configs\baselines\ettm2_dlinear.json,recorded-in-run-config,complete matching run
+ETTm2,PatchTST,42,reused,ETTm2_PatchTST_seed42,configs\baselines\ettm2_patchtst.json,recorded-in-run-config,complete matching run
+ETTm2,PatchTST,43,reused,ETTm2_PatchTST_seed43,configs\baselines\ettm2_patchtst.json,recorded-in-run-config,complete matching run
+ETTm2,PatchTST,44,trained,ETTm2_PatchTST_seed44,configs\baselines\ettm2_patchtst.json,62a9f3a5d13657215dbaee58fbedb46d5300af0a,
+ETTm2,PatchTST,45,trained,ETTm2_PatchTST_seed45,configs\baselines\ettm2_patchtst.json,62a9f3a5d13657215dbaee58fbedb46d5300af0a,
+ETTm2,PatchTST,46,trained,ETTm2_PatchTST_seed46,configs\baselines\ettm2_patchtst.json,62a9f3a5d13657215dbaee58fbedb46d5300af0a,
+ETTm2,TCN,42,trained,ETTm2_TCN_seed42,configs\baselines\ettm2_tcn.json,62a9f3a5d13657215dbaee58fbedb46d5300af0a,
+ETTm2,TCN,43,trained,ETTm2_TCN_seed43,configs\baselines\ettm2_tcn.json,62a9f3a5d13657215dbaee58fbedb46d5300af0a,
+ETTm2,TCN,44,trained,ETTm2_TCN_seed44,configs\baselines\ettm2_tcn.json,62a9f3a5d13657215dbaee58fbedb46d5300af0a,
+ETTm2,TCN,45,trained,ETTm2_TCN_seed45,configs\baselines\ettm2_tcn.json,62a9f3a5d13657215dbaee58fbedb46d5300af0a,
+ETTm2,TCN,46,trained,ETTm2_TCN_seed46,configs\baselines\ettm2_tcn.json,62a9f3a5d13657215dbaee58fbedb46d5300af0a,
+Weather,DLinear,42,trained,Weather_DLinear_seed42,configs\baselines\weather_dlinear.json,62a9f3a5d13657215dbaee58fbedb46d5300af0a,
+Weather,DLinear,43,trained,Weather_DLinear_seed43,configs\baselines\weather_dlinear.json,62a9f3a5d13657215dbaee58fbedb46d5300af0a,
+Weather,DLinear,44,trained,Weather_DLinear_seed44,configs\baselines\weather_dlinear.json,62a9f3a5d13657215dbaee58fbedb46d5300af0a,
+Weather,DLinear,45,trained,Weather_DLinear_seed45,configs\baselines\weather_dlinear.json,62a9f3a5d13657215dbaee58fbedb46d5300af0a,
+Weather,DLinear,46,trained,Weather_DLinear_seed46,configs\baselines\weather_dlinear.json,62a9f3a5d13657215dbaee58fbedb46d5300af0a,
+Weather,PatchTST,42,trained,Weather_PatchTST_seed42,configs\baselines\weather_patchtst.json,62a9f3a5d13657215dbaee58fbedb46d5300af0a,
+Weather,PatchTST,43,trained,Weather_PatchTST_seed43,configs\baselines\weather_patchtst.json,62a9f3a5d13657215dbaee58fbedb46d5300af0a,
+Weather,PatchTST,44,trained,Weather_PatchTST_seed44,configs\baselines\weather_patchtst.json,62a9f3a5d13657215dbaee58fbedb46d5300af0a,
+Weather,PatchTST,45,trained,Weather_PatchTST_seed45,configs\baselines\weather_patchtst.json,62a9f3a5d13657215dbaee58fbedb46d5300af0a,
+Weather,PatchTST,46,trained,Weather_PatchTST_seed46,configs\baselines\weather_patchtst.json,62a9f3a5d13657215dbaee58fbedb46d5300af0a,
+Weather,TCN,42,trained,Weather_TCN_seed42,configs\baselines\weather_tcn.json,62a9f3a5d13657215dbaee58fbedb46d5300af0a,
+Weather,TCN,43,trained,Weather_TCN_seed43,configs\baselines\weather_tcn.json,62a9f3a5d13657215dbaee58fbedb46d5300af0a,
+Weather,TCN,44,trained,Weather_TCN_seed44,configs\baselines\weather_tcn.json,62a9f3a5d13657215dbaee58fbedb46d5300af0a,
+Weather,TCN,45,trained,Weather_TCN_seed45,configs\baselines\weather_tcn.json,62a9f3a5d13657215dbaee58fbedb46d5300af0a,
+Weather,TCN,46,trained,Weather_TCN_seed46,configs\baselines\weather_tcn.json,62a9f3a5d13657215dbaee58fbedb46d5300af0a,
+Electricity,DLinear,42,trained,Electricity_DLinear_seed42,configs\baselines\electricity_dlinear.json,62a9f3a5d13657215dbaee58fbedb46d5300af0a,
+Electricity,DLinear,43,trained,Electricity_DLinear_seed43,configs\baselines\electricity_dlinear.json,62a9f3a5d13657215dbaee58fbedb46d5300af0a,
+Electricity,DLinear,44,trained,Electricity_DLinear_seed44,configs\baselines\electricity_dlinear.json,62a9f3a5d13657215dbaee58fbedb46d5300af0a,
+Electricity,DLinear,45,trained,Electricity_DLinear_seed45,configs\baselines\electricity_dlinear.json,62a9f3a5d13657215dbaee58fbedb46d5300af0a,
+Electricity,DLinear,46,trained,Electricity_DLinear_seed46,configs\baselines\electricity_dlinear.json,62a9f3a5d13657215dbaee58fbedb46d5300af0a,

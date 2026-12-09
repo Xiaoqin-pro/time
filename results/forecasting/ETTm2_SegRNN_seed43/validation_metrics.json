@@ -1,0 +1,13 @@
+{
+  "dataset": "ETTm2",
+  "model": "SegRNN",
+  "seed": 43,
+  "best_epoch": 1,
+  "validation_windows": 11425,
+  "mse_original_scale": 11.556708335876465,
+  "mae_original_scale": 2.247313976287842,
+  "nmse": 0.14989447593688965,
+  "nmae": 0.27566292881965637,
+  "mse_scaled": 0.14989447593688965,
+  "inference_ms_per_window": 0.024160109623386248
+}

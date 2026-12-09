@@ -1,0 +1,13 @@
+{
+  "dataset": "Traffic",
+  "model": "iTransformer",
+  "seed": 42,
+  "best_epoch": 30,
+  "validation_windows": 1661,
+  "mse_original_scale": 0.0008092703646980226,
+  "mae_original_scale": 0.013852320611476898,
+  "nmse": 0.42293959856033325,
+  "nmae": 0.30847740173339844,
+  "mse_scaled": 0.42293962836265564,
+  "inference_ms_per_window": 0.9854341549311038
+}

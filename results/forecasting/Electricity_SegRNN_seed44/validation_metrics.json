@@ -1,0 +1,13 @@
+{
+  "dataset": "Electricity",
+  "model": "SegRNN",
+  "seed": 44,
+  "best_epoch": 30,
+  "validation_windows": 2537,
+  "mse_original_scale": 2374734.75,
+  "mae_original_scale": 194.0948486328125,
+  "nmse": 0.18052540719509125,
+  "nmae": 0.2688291370868683,
+  "mse_scaled": 0.18052539229393005,
+  "inference_ms_per_window": 0.32115767015732316
+}

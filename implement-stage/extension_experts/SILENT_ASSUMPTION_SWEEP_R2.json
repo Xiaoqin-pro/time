@@ -1,0 +1,46 @@
+{
+  "review_independence": "same-family",
+  "acceptance_status": "provisional",
+  "undeclared": [
+    {
+      "site": "experiments/forecasting/run_expert_expansion.py:41-61,64-79",
+      "decision": "Reuse equivalence ignored source revision, device, TF32, and cuDNN settings.",
+      "why_it_matters": "Different code or precision controls could be reported as reused.",
+      "class": "semantic"
+    },
+    {
+      "site": "experiments/forecasting/train_forecast.py:242-244,389; summarize_baselines.py:66; run_all_baselines.py:171",
+      "decision": "Dirty-source metadata was not exposed in metrics or downstream summaries.",
+      "why_it_matters": "Primary artifacts could still appear to come from a clean HEAD.",
+      "class": "semantic"
+    },
+    {
+      "site": "experiments/forecasting/run_expert_expansion.py:78; train_forecast.py:253-255",
+      "decision": "Requested AMP and effective AMP were not distinguished.",
+      "why_it_matters": "A CPU run requested with AMP could never satisfy reuse.",
+      "class": "interface"
+    },
+    {
+      "site": "experiments/forecasting/run_expert_expansion.py:82-95,174,203-207",
+      "decision": "Manifest rows omitted CLI batch/AMP overrides and effective values.",
+      "why_it_matters": "The matrix artifact could not identify the executed treatment.",
+      "class": "interface"
+    }
+  ],
+  "stale_rows": [
+    {
+      "id": "A-006",
+      "stated": "Old conservative batch sizes.",
+      "actual": "Configs use RTX 3090 batch sizes 64/32 and 128/64.",
+      "class": "semantic"
+    },
+    {
+      "id": "A-011",
+      "stated": "Precision can be overridden without mismatch.",
+      "actual": "Calling float32_matmul_precision high after allow_tf32=false re-enabled TF32.",
+      "class": "semantic"
+    }
+  ],
+  "semantic_undeclared": 2,
+  "verdict": "gaps"
+}

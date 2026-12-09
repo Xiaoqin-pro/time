@@ -1,0 +1,13 @@
+{
+  "dataset": "Traffic",
+  "model": "SegRNN",
+  "seed": 44,
+  "best_epoch": 30,
+  "validation_windows": 1661,
+  "mse_original_scale": 0.0008797031478025019,
+  "mae_original_scale": 0.014403955079615116,
+  "nmse": 0.45962104201316833,
+  "nmae": 0.3200860023498535,
+  "mse_scaled": 0.45962104201316833,
+  "inference_ms_per_window": 0.8062725322638413
+}

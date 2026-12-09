@@ -1,0 +1,22 @@
+{
+  "dataset": "Weather",
+  "model": "PatchTST",
+  "seed": 42,
+  "device": "cuda",
+  "parameter_count": 548960,
+  "source_code_commit": "62a9f3a5d13657215dbaee58fbedb46d5300af0a",
+  "best_epoch": 12,
+  "epochs_trained": 20,
+  "best_validation_mse_scaled": 0.4599102563486583,
+  "validation_mse_original_scale": 5692.4853515625,
+  "validation_mae_original_scale": 22.557270050048828,
+  "validation_nmse": 0.45991024374961853,
+  "validation_nmae": 0.31188294291496277,
+  "validation_inference_ms_per_window": 0.15091395168677693,
+  "test_mse_original_scale": 2932.46484375,
+  "test_mae_original_scale": 15.483269691467285,
+  "test_inference_ms_per_window": 0.16714371888064902,
+  "test_windows": 10444,
+  "test_targets": 1002624,
+  "checkpoint": "checkpoints\\Weather_PatchTST_seed42.pt"
+}

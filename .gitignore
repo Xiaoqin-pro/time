@@ -1,0 +1,15 @@
+# Downloaded datasets are kept locally and excluded from Git
+/dataset/*.csv
+/dataset/*.part
+
+# Training artifacts
+/checkpoints/*
+!/checkpoints/.gitkeep
+/logs/*
+!/logs/.gitkeep
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]

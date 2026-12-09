@@ -1,0 +1,59 @@
+{
+  "dataset": "ETTh1",
+  "model": "TimeMixer",
+  "features": "M",
+  "target": "all",
+  "seq_len": 96,
+  "pred_len": 96,
+  "batch_size": 128,
+  "epochs": 30,
+  "patience": 8,
+  "learning_rate": 0.0001,
+  "loss": "MSE",
+  "optimizer": "Adam",
+  "seed": 42,
+  "device": "auto",
+  "shuffle_train_windows": false,
+  "split": {
+    "train_months": 12,
+    "validation_months": 4,
+    "test_months": 4,
+    "hours_per_month": 720
+  },
+  "model_config": {
+    "scales": [
+      1,
+      2,
+      4
+    ],
+    "kernel_size": 3,
+    "dropout": 0.2,
+    "revin": true
+  },
+  "num_workers": 12,
+  "allow_tf32": true,
+  "cudnn_benchmark": true,
+  "device_used": "cuda",
+  "config_path": "configs/baselines/etth1_timemixer.json",
+  "row_boundaries": {
+    "train_end": 8640,
+    "validation_end": 11520,
+    "test_end": 14400
+  },
+  "unused_rows_after_official_test_split": 3020,
+  "scaler_fit_rows": 8640,
+  "preprocessing": {
+    "rule": "no dataset-specific correction"
+  },
+  "window_counts": {
+    "train": 8449,
+    "validation": 2785,
+    "test": 2785
+  },
+  "parameter_count": 25815,
+  "source_code_commit": "unknown",
+  "source_code_dirty": null,
+  "source_code_revision": "unknown",
+  "source_config": "configs/baselines/etth1_timemixer.json",
+  "amp": true
+}

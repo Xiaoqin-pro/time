@@ -1,0 +1,8 @@
+{
+  "primary_seed": 42,
+  "replicate_seeds": [
+    42,
+    43,
+    44
+  ]
+}

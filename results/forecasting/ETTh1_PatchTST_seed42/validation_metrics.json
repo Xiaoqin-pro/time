@@ -1,0 +1,15 @@
+{
+  "dataset": "ETTh1",
+  "model": "PatchTST",
+  "seed": 42,
+  "best_epoch": 11,
+  "validation_windows": 2785,
+  "inference_ms_per_window": 0.08316876122095125,
+  "metrics_original_scale": {
+    "mse": 8.380952835083008,
+    "mae": 1.77700674533844,
+    "rmse": 2.8949875362569366,
+    "nmse": 0.703726589679718,
+    "nmae": 0.557068407535553
+  }
+}

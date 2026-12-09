@@ -1,0 +1,13 @@
+{
+  "dataset": "ETTh2",
+  "model": "iTransformer",
+  "seed": 44,
+  "best_epoch": 9,
+  "validation_windows": 2785,
+  "mse_original_scale": 13.746814727783203,
+  "mae_original_scale": 2.490103244781494,
+  "nmse": 0.21600164473056793,
+  "nmae": 0.32118847966194153,
+  "mse_scaled": 0.2160016894340515,
+  "inference_ms_per_window": 0.05350349407435748
+}

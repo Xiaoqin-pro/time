@@ -1,0 +1,22 @@
+{
+  "dataset": "Electricity",
+  "model": "PatchTST",
+  "seed": 43,
+  "device": "cuda",
+  "parameter_count": 548960,
+  "source_code_commit": "unknown",
+  "best_epoch": 30,
+  "epochs_trained": 30,
+  "best_validation_mse_scaled": 0.16678835607838996,
+  "validation_mse_original_scale": 2165066.5,
+  "validation_mae_original_scale": 177.2349395751953,
+  "validation_nmse": 0.1667884737253189,
+  "validation_nmae": 0.24842292070388794,
+  "validation_inference_ms_per_window": 0.8374782474428873,
+  "test_mse_original_scale": 5533197.0,
+  "test_mae_original_scale": 234.37982177734375,
+  "test_inference_ms_per_window": 1.0371427744129331,
+  "test_windows": 5165,
+  "test_targets": 495840,
+  "checkpoint": "checkpoints/Electricity_PatchTST_seed43.pt"
+}

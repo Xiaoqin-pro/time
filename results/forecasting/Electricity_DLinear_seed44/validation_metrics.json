@@ -1,0 +1,13 @@
+{
+  "dataset": "Electricity",
+  "model": "DLinear",
+  "seed": 44,
+  "best_epoch": 100,
+  "validation_windows": 2537,
+  "mse_original_scale": 1838321.75,
+  "mae_original_scale": 177.87515258789062,
+  "nmse": 0.17318794131278992,
+  "nmae": 0.25298184156417847,
+  "mse_scaled": 0.17318794131278992,
+  "inference_ms_per_window": 0.16629191958993397
+}

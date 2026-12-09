@@ -1,0 +1,13 @@
+{
+  "dataset": "Weather",
+  "model": "TCN",
+  "seed": 43,
+  "best_epoch": 17,
+  "validation_windows": 5175,
+  "mse_original_scale": 11394.861328125,
+  "mae_original_scale": 35.36560821533203,
+  "nmse": 0.4841046631336212,
+  "nmae": 0.38139697909355164,
+  "mse_scaled": 0.4841046631336212,
+  "inference_ms_per_window": 0.136278318837375
+}

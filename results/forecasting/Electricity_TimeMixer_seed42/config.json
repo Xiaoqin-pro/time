@@ -1,0 +1,60 @@
+{
+  "dataset": "Electricity",
+  "model": "TimeMixer",
+  "features": "M",
+  "target": "all",
+  "seq_len": 96,
+  "pred_len": 96,
+  "batch_size": 128,
+  "epochs": 30,
+  "patience": 8,
+  "learning_rate": 0.0001,
+  "loss": "MSE",
+  "optimizer": "Adam",
+  "seed": 42,
+  "device": "auto",
+  "shuffle_train_windows": false,
+  "split": {
+    "train_ratio": 0.7,
+    "val_ratio": 0.1,
+    "test_ratio": 0.2
+  },
+  "model_config": {
+    "scales": [
+      1,
+      2,
+      4
+    ],
+    "kernel_size": 3,
+    "dropout": 0.2,
+    "revin": true
+  },
+  "num_workers": 12,
+  "allow_tf32": true,
+  "cudnn_benchmark": true,
+  "float32_matmul_precision": "high",
+  "device_used": "cuda",
+  "config_path": "configs/baselines/electricity_timemixer.json",
+  "row_boundaries": {
+    "train_end": 18412,
+    "validation_end": 21044,
+    "test_end": 26304
+  },
+  "unused_rows_after_official_test_split": 0,
+  "scaler_fit_rows": 18412,
+  "preprocessing": {
+    "rule": "no dataset-specific correction"
+  },
+  "window_counts": {
+    "train": 18221,
+    "validation": 2537,
+    "test": 5165
+  },
+  "save_test_predictions": false,
+  "parameter_count": 29583,
+  "source_code_commit": "unknown",
+  "source_code_dirty": null,
+  "source_code_revision": "unknown",
+  "source_config": "configs/baselines/electricity_timemixer.json",
+  "amp": true
+}

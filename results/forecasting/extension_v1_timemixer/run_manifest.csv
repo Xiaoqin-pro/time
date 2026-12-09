@@ -1,0 +1,13 @@
+dataset,model,seed,run_name,config,status,error
+ETTh1,TimeMixer,42,ETTh1_TimeMixer_seed42,configs/baselines/etth1_timemixer.json,reused,
+ETTh1,TimeMixer,43,ETTh1_TimeMixer_seed43,configs/baselines/etth1_timemixer.json,reused,
+ETTh1,TimeMixer,44,ETTh1_TimeMixer_seed44,configs/baselines/etth1_timemixer.json,reused,
+ETTm1,TimeMixer,42,ETTm1_TimeMixer_seed42,configs/baselines/ettm1_timemixer.json,reused,
+ETTm1,TimeMixer,43,ETTm1_TimeMixer_seed43,configs/baselines/ettm1_timemixer.json,reused,
+ETTm1,TimeMixer,44,ETTm1_TimeMixer_seed44,configs/baselines/ettm1_timemixer.json,reused,
+Weather,TimeMixer,42,Weather_TimeMixer_seed42,configs/baselines/weather_timemixer.json,trained,
+Weather,TimeMixer,43,Weather_TimeMixer_seed43,configs/baselines/weather_timemixer.json,trained,
+Weather,TimeMixer,44,Weather_TimeMixer_seed44,configs/baselines/weather_timemixer.json,trained,
+Traffic,TimeMixer,42,Traffic_TimeMixer_seed42,configs/baselines/traffic_timemixer.json,trained,
+Traffic,TimeMixer,43,Traffic_TimeMixer_seed43,configs/baselines/traffic_timemixer.json,trained,
+Traffic,TimeMixer,44,Traffic_TimeMixer_seed44,configs/baselines/traffic_timemixer.json,trained,

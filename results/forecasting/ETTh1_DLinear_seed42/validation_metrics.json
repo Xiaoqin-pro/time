@@ -1,0 +1,15 @@
+{
+  "dataset": "ETTh1",
+  "model": "DLinear",
+  "seed": 42,
+  "best_epoch": 100,
+  "validation_windows": 2785,
+  "inference_ms_per_window": 0.04756631957399667,
+  "metrics_original_scale": {
+    "mse": 8.151654243469238,
+    "mae": 1.7132998704910278,
+    "rmse": 2.8551101981305798,
+    "nmse": 0.6644068956375122,
+    "nmae": 0.5385945439338684
+  }
+}

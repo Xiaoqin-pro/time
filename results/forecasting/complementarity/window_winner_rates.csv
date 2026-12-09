@@ -1,0 +1,7 @@
+metric,model,windows_won,win_rate
+raw_mse,DLinear,1318,0.4732495511669659
+raw_mse,PatchTST,916,0.3289048473967684
+raw_mse,TCN,551,0.1978456014362657
+normalized_mse,DLinear,1436,0.5156193895870737
+normalized_mse,PatchTST,749,0.2689407540394973
+normalized_mse,TCN,600,0.21543985637342908

@@ -1,0 +1,25 @@
+{
+  "undeclared": [
+    {
+      "site": "src/data_analysis/analyze_datasets.py:save_overview and run_deep",
+      "decision": "Time-series, rolling-statistic, and STL plots display every max(1, n // 5000)-th observation, while calculations use the full series.",
+      "why_it_matters": "The plotted curves are regularly subsampled and may omit short excursions. A-001 declares full-file analysis but the ledger does not distinguish numerical coverage from visual coverage.",
+      "class": "semantic"
+    },
+    {
+      "site": "src/data_analysis/analyze_datasets.py:adf_result",
+      "decision": "ADF uses the library's constant-only regression specification, without a deterministic trend, and reports rejection at a fixed 5% significance threshold.",
+      "why_it_matters": "The regression specification determines the test being performed, and the threshold determines the reported rejection decision. A-006 declares lag selection but neither choice.",
+      "class": "semantic"
+    },
+    {
+      "site": "src/data_analysis/analyze_datasets.py:save_correlations",
+      "decision": "Correlation matrices and their summaries use contemporaneous Pearson correlation on raw variable values.",
+      "why_it_matters": "The results describe linear association at matching timestamps. A-004 declares variable selection but does not declare the correlation definition.",
+      "class": "semantic"
+    }
+  ],
+  "stale_rows": [],
+  "semantic_undeclared": 3,
+  "verdict": "gaps"
+}

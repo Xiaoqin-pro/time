@@ -1,0 +1,4 @@
+dataset,model,seed,run_name,config,batch_size_override,amp_requested,status,error,effective_batch_size,effective_amp,allow_tf32,cudnn_benchmark,source_code_revision
+Electricity,TimeMixer,42,Electricity_TimeMixer_seed42,configs/baselines/electricity_timemixer.json,,True,trained,,128,True,True,True,unknown
+Electricity,TimeMixer,43,Electricity_TimeMixer_seed43,configs/baselines/electricity_timemixer.json,,True,trained,,128,True,True,True,unknown
+Electricity,TimeMixer,44,Electricity_TimeMixer_seed44,configs/baselines/electricity_timemixer.json,,True,trained,,128,True,True,True,unknown

@@ -1,0 +1,22 @@
+{
+  "dataset": "Weather",
+  "model": "TCN",
+  "seed": 43,
+  "device": "cuda",
+  "parameter_count": 247712,
+  "source_code_commit": "62a9f3a5d13657215dbaee58fbedb46d5300af0a",
+  "best_epoch": 17,
+  "epochs_trained": 27,
+  "best_validation_mse_scaled": 0.48410465959189597,
+  "validation_mse_original_scale": 11394.861328125,
+  "validation_mae_original_scale": 35.36560821533203,
+  "validation_nmse": 0.4841046631336212,
+  "validation_nmae": 0.38139697909355164,
+  "validation_inference_ms_per_window": 0.136278318837375,
+  "test_mse_original_scale": 37964.078125,
+  "test_mae_original_scale": 65.20372009277344,
+  "test_inference_ms_per_window": 0.1311400995767648,
+  "test_windows": 10444,
+  "test_targets": 1002624,
+  "checkpoint": "checkpoints\\Weather_TCN_seed43.pt"
+}

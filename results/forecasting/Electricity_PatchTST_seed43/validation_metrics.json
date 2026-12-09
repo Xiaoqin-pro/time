@@ -1,0 +1,13 @@
+{
+  "dataset": "Electricity",
+  "model": "PatchTST",
+  "seed": 43,
+  "best_epoch": 30,
+  "validation_windows": 2537,
+  "mse_original_scale": 2165066.5,
+  "mae_original_scale": 177.2349395751953,
+  "nmse": 0.1667884737253189,
+  "nmae": 0.24842292070388794,
+  "mse_scaled": 0.1667884737253189,
+  "inference_ms_per_window": 0.8374782474428873
+}

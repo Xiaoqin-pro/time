@@ -1,0 +1,4 @@
+dataset,model,seed,run_name,config,batch_size_override,amp_requested,status,error,effective_batch_size,effective_amp,allow_tf32,cudnn_benchmark,source_code_revision
+Traffic,SegRNN,42,Traffic_SegRNN_seed42,configs/baselines/traffic_segrnn.json,,True,trained,,64,True,True,True,unknown
+Traffic,SegRNN,43,Traffic_SegRNN_seed43,configs/baselines/traffic_segrnn.json,,True,trained,,64,True,True,True,unknown
+Traffic,SegRNN,44,Traffic_SegRNN_seed44,configs/baselines/traffic_segrnn.json,,True,trained,,64,True,True,True,unknown

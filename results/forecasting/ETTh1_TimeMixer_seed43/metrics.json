@@ -1,0 +1,22 @@
+{
+  "dataset": "ETTh1",
+  "model": "TimeMixer",
+  "seed": 43,
+  "device": "cuda",
+  "parameter_count": 25815,
+  "source_code_commit": "unknown",
+  "best_epoch": 30,
+  "epochs_trained": 30,
+  "best_validation_mse_scaled": 0.7256425508797918,
+  "validation_mse_original_scale": 8.72916316986084,
+  "validation_mae_original_scale": 1.7992146015167236,
+  "validation_nmse": 0.725642204284668,
+  "validation_nmae": 0.564797580242157,
+  "validation_inference_ms_per_window": 0.037195592035189996,
+  "test_mse_original_scale": 8.805852890014648,
+  "test_mae_original_scale": 1.5265401601791382,
+  "test_inference_ms_per_window": 0.1267438359839484,
+  "test_windows": 2785,
+  "test_targets": 267360,
+  "checkpoint": "checkpoints/ETTh1_TimeMixer_seed43.pt"
+}

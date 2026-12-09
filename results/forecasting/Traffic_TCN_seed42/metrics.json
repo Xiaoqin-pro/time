@@ -1,0 +1,22 @@
+{
+  "dataset": "Traffic",
+  "model": "TCN",
+  "seed": 42,
+  "device": "cuda",
+  "parameter_count": 5710848,
+  "source_code_commit": "unknown",
+  "best_epoch": 38,
+  "epochs_trained": 40,
+  "best_validation_mse_scaled": 0.5499881134917405,
+  "validation_mse_original_scale": 0.000910564383957535,
+  "validation_mae_original_scale": 0.01629883237183094,
+  "validation_nmse": 0.5499873757362366,
+  "validation_nmae": 0.3643442690372467,
+  "validation_inference_ms_per_window": 0.7650275473033786,
+  "test_mse_original_scale": 0.001158595783635974,
+  "test_mae_original_scale": 0.018565068021416664,
+  "test_inference_ms_per_window": 1.0033609273789166,
+  "test_windows": 3413,
+  "test_targets": 327648,
+  "checkpoint": "checkpoints/Traffic_TCN_seed42.pt"
+}

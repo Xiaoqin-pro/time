@@ -1,0 +1,13 @@
+dataset,model,seed,run_name,config,batch_size_override,amp_requested,status,error,effective_batch_size,effective_amp,allow_tf32,cudnn_benchmark,source_code_revision
+ETTh1,SegRNN,42,ETTh1_SegRNN_seed42,configs/baselines/etth1_segrnn.json,,True,trained,,256,True,True,True,unknown
+ETTh1,SegRNN,43,ETTh1_SegRNN_seed43,configs/baselines/etth1_segrnn.json,,True,trained,,256,True,True,True,unknown
+ETTh1,SegRNN,44,ETTh1_SegRNN_seed44,configs/baselines/etth1_segrnn.json,,True,trained,,256,True,True,True,unknown
+ETTh2,SegRNN,42,ETTh2_SegRNN_seed42,configs/baselines/etth2_segrnn.json,,True,trained,,256,True,True,True,unknown
+ETTh2,SegRNN,43,ETTh2_SegRNN_seed43,configs/baselines/etth2_segrnn.json,,True,trained,,256,True,True,True,unknown
+ETTh2,SegRNN,44,ETTh2_SegRNN_seed44,configs/baselines/etth2_segrnn.json,,True,trained,,256,True,True,True,unknown
+ETTm1,SegRNN,42,ETTm1_SegRNN_seed42,configs/baselines/ettm1_segrnn.json,,True,trained,,256,True,True,True,unknown
+ETTm1,SegRNN,43,ETTm1_SegRNN_seed43,configs/baselines/ettm1_segrnn.json,,True,trained,,256,True,True,True,unknown
+ETTm1,SegRNN,44,ETTm1_SegRNN_seed44,configs/baselines/ettm1_segrnn.json,,True,trained,,256,True,True,True,unknown
+ETTm2,SegRNN,42,ETTm2_SegRNN_seed42,configs/baselines/ettm2_segrnn.json,,True,trained,,256,True,True,True,unknown
+ETTm2,SegRNN,43,ETTm2_SegRNN_seed43,configs/baselines/ettm2_segrnn.json,,True,trained,,256,True,True,True,unknown
+ETTm2,SegRNN,44,ETTm2_SegRNN_seed44,configs/baselines/ettm2_segrnn.json,,True,trained,,256,True,True,True,unknown

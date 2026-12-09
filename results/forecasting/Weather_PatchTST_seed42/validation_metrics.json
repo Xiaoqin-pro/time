@@ -1,0 +1,13 @@
+{
+  "dataset": "Weather",
+  "model": "PatchTST",
+  "seed": 42,
+  "best_epoch": 12,
+  "validation_windows": 5175,
+  "mse_original_scale": 5692.4853515625,
+  "mae_original_scale": 22.557270050048828,
+  "nmse": 0.45991024374961853,
+  "nmae": 0.31188294291496277,
+  "mse_scaled": 0.45991024374961853,
+  "inference_ms_per_window": 0.15091395168677693
+}

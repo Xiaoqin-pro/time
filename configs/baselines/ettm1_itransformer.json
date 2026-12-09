@@ -1,0 +1,31 @@
+{
+  "dataset": "ETTm1",
+  "model": "iTransformer",
+  "features": "M",
+  "target": "all",
+  "seq_len": 96,
+  "pred_len": 96,
+  "batch_size": 64,
+  "epochs": 30,
+  "patience": 8,
+  "learning_rate": 0.0001,
+  "loss": "MSE",
+  "optimizer": "Adam",
+  "seed": 42,
+  "device": "auto",
+  "shuffle_train_windows": false,
+  "split": {
+    "train_months": 12,
+    "validation_months": 4,
+    "test_months": 4,
+    "samples_per_month": 2880
+  },
+  "model_config": {
+    "d_model": 128,
+    "n_heads": 4,
+    "e_layers": 2,
+    "d_ff": 256,
+    "dropout": 0.2,
+    "revin": true
+  }
+}

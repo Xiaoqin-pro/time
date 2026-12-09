@@ -1,0 +1,22 @@
+{
+  "dataset": "Traffic",
+  "model": "DLinear",
+  "seed": 43,
+  "device": "cuda",
+  "parameter_count": 18624,
+  "source_code_commit": "unknown",
+  "best_epoch": 100,
+  "epochs_trained": 100,
+  "best_validation_mse_scaled": 0.5695570514260969,
+  "validation_mse_original_scale": 0.0011331286514177918,
+  "validation_mae_original_scale": 0.017350804060697556,
+  "validation_nmse": 0.5695576071739197,
+  "validation_nmae": 0.3866627812385559,
+  "validation_inference_ms_per_window": 0.9237115606688039,
+  "test_mse_original_scale": 0.0013190882746130228,
+  "test_mae_original_scale": 0.0189158134162426,
+  "test_inference_ms_per_window": 0.884926062701622,
+  "test_windows": 3413,
+  "test_targets": 327648,
+  "checkpoint": "checkpoints/Traffic_DLinear_seed43.pt"
+}

@@ -1,0 +1,22 @@
+{
+  "dataset": "Traffic",
+  "model": "PatchTST",
+  "seed": 42,
+  "device": "cuda",
+  "parameter_count": 548960,
+  "source_code_commit": "unknown",
+  "best_epoch": 30,
+  "epochs_trained": 30,
+  "best_validation_mse_scaled": 0.4282885501716311,
+  "validation_mse_original_scale": 0.0008181275334209204,
+  "validation_mae_original_scale": 0.013170471414923668,
+  "validation_nmse": 0.42828747630119324,
+  "validation_nmae": 0.2932159900665283,
+  "validation_inference_ms_per_window": 2.3373734225025027,
+  "test_mse_original_scale": 0.0009202008950524032,
+  "test_mae_original_scale": 0.01411190815269947,
+  "test_inference_ms_per_window": 2.6673654409781986,
+  "test_windows": 3413,
+  "test_targets": 327648,
+  "checkpoint": "checkpoints/Traffic_PatchTST_seed42.pt"
+}

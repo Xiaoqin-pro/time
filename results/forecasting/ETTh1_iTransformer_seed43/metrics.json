@@ -1,0 +1,22 @@
+{
+  "dataset": "ETTh1",
+  "model": "iTransformer",
+  "seed": 43,
+  "device": "cuda",
+  "parameter_count": 290912,
+  "source_code_commit": "unknown",
+  "best_epoch": 20,
+  "epochs_trained": 28,
+  "best_validation_mse_scaled": 0.7079682018213255,
+  "validation_mse_original_scale": 8.338552474975586,
+  "validation_mae_original_scale": 1.759279727935791,
+  "validation_nmse": 0.7079680562019348,
+  "validation_nmae": 0.5556020140647888,
+  "validation_inference_ms_per_window": 0.06385148073173726,
+  "test_mse_original_scale": 8.185596466064453,
+  "test_mae_original_scale": 1.4736480712890625,
+  "test_inference_ms_per_window": 0.1275750803401697,
+  "test_windows": 2785,
+  "test_targets": 267360,
+  "checkpoint": "checkpoints/ETTh1_iTransformer_seed43.pt"
+}

@@ -1,0 +1,54 @@
+{
+  "dataset": "ETTh2",
+  "model": "TCN",
+  "features": "M",
+  "target": "all",
+  "seq_len": 96,
+  "pred_len": 96,
+  "batch_size": 16,
+  "epochs": 40,
+  "patience": 10,
+  "learning_rate": 0.001,
+  "loss": "MSE",
+  "optimizer": "Adam",
+  "seed": 43,
+  "device": "auto",
+  "shuffle_train_windows": false,
+  "split": {
+    "train_months": 12,
+    "validation_months": 4,
+    "test_months": 4,
+    "hours_per_month": 720
+  },
+  "model_config": {
+    "channels": [
+      64,
+      64,
+      64,
+      64,
+      64
+    ],
+    "kernel_size": 3,
+    "dropout": 0.2
+  },
+  "device_used": "cuda",
+  "config_path": "configs\\baselines\\etth2_tcn.json",
+  "row_boundaries": {
+    "train_end": 8640,
+    "validation_end": 11520,
+    "test_end": 14400
+  },
+  "unused_rows_after_official_test_split": 3020,
+  "scaler_fit_rows": 8640,
+  "preprocessing": {
+    "rule": "no dataset-specific correction"
+  },
+  "window_counts": {
+    "train": 8449,
+    "validation": 2785,
+    "test": 2785
+  },
+  "parameter_count": 156768,
+  "source_code_commit": "62a9f3a5d13657215dbaee58fbedb46d5300af0a",
+  "source_config": "configs\\baselines\\etth2_tcn.json"
+}

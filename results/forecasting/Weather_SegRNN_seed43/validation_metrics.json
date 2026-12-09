@@ -1,0 +1,13 @@
+{
+  "dataset": "Weather",
+  "model": "SegRNN",
+  "seed": 43,
+  "best_epoch": 21,
+  "validation_windows": 5175,
+  "mse_original_scale": 6233.58740234375,
+  "mae_original_scale": 22.836904525756836,
+  "nmse": 0.4635263681411743,
+  "nmae": 0.31504330039024353,
+  "mse_scaled": 0.4635263681411743,
+  "inference_ms_per_window": 0.06452935419364828
+}

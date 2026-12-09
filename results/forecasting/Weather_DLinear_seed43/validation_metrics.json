@@ -1,0 +1,13 @@
+{
+  "dataset": "Weather",
+  "model": "DLinear",
+  "seed": 43,
+  "best_epoch": 93,
+  "validation_windows": 5175,
+  "mse_original_scale": 7958.4853515625,
+  "mae_original_scale": 30.867565155029297,
+  "nmse": 0.49689871072769165,
+  "nmae": 0.3670946955680847,
+  "mse_scaled": 0.49689871072769165,
+  "inference_ms_per_window": 0.04110900483292118
+}

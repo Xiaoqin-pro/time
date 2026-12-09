@@ -1,0 +1,13 @@
+{
+  "dataset": "Traffic",
+  "model": "TCN",
+  "seed": 43,
+  "best_epoch": 31,
+  "validation_windows": 1661,
+  "mse_original_scale": 0.0009743882110342383,
+  "mae_original_scale": 0.01702709309756756,
+  "nmse": 0.5754207968711853,
+  "nmae": 0.38083118200302124,
+  "mse_scaled": 0.5754207968711853,
+  "inference_ms_per_window": 0.6719221145672694
+}

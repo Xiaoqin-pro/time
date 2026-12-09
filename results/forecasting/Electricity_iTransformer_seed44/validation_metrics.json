@@ -1,0 +1,13 @@
+{
+  "dataset": "Electricity",
+  "model": "iTransformer",
+  "seed": 44,
+  "best_epoch": 30,
+  "validation_windows": 2537,
+  "mse_original_scale": 1824594.625,
+  "mae_original_scale": 172.09085083007812,
+  "nmse": 0.1458151787519455,
+  "nmae": 0.24037373065948486,
+  "mse_scaled": 0.1458151787519455,
+  "inference_ms_per_window": 0.2589191265689091
+}

@@ -1,0 +1,13 @@
+{
+  "dataset": "ETTm2",
+  "model": "DLinear",
+  "seed": 43,
+  "best_epoch": 71,
+  "validation_windows": 11425,
+  "mse_original_scale": 9.003351211547852,
+  "mae_original_scale": 1.9961544275283813,
+  "nmse": 0.13330943882465363,
+  "nmae": 0.2588644325733185,
+  "mse_scaled": 0.13330943882465363,
+  "inference_ms_per_window": 0.035312043763269185
+}

@@ -1,0 +1,34 @@
+{
+  "dataset": "ETTh1",
+  "model": "TCN",
+  "features": "M",
+  "target": "all",
+  "seq_len": 96,
+  "pred_len": 96,
+  "batch_size": 16,
+  "epochs": 40,
+  "patience": 10,
+  "learning_rate": 0.001,
+  "loss": "MSE",
+  "optimizer": "Adam",
+  "seed": 42,
+  "device": "auto",
+  "shuffle_train_windows": false,
+  "split": {
+    "train_months": 12,
+    "validation_months": 4,
+    "test_months": 4,
+    "hours_per_month": 720
+  },
+  "model_config": {
+    "channels": [
+      64,
+      64,
+      64,
+      64,
+      64
+    ],
+    "kernel_size": 3,
+    "dropout": 0.2
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "dataset": "Electricity",
+  "model": "TCN",
+  "seed": 42,
+  "best_epoch": 39,
+  "validation_windows": 2537,
+  "mse_original_scale": 9941689.0,
+  "mae_original_scale": 348.27801513671875,
+  "nmse": 0.26391133666038513,
+  "nmae": 0.36860257387161255,
+  "mse_scaled": 0.26391133666038513,
+  "inference_ms_per_window": 0.2978080589945362
+}
