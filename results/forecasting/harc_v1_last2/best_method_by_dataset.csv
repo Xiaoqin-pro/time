@@ -1,0 +1,3 @@
+dataset,best_method,best_nmse,best_single_nmse,gain_vs_best_single_pct
+Electricity,HARC-Gated,0.15874250729878744,0.1653731813033422,4.009521950474047
+Traffic,HARC-Horizon,0.43557944893836975,0.46101335684458417,5.516956836196102

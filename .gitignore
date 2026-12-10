@@ -8,6 +8,11 @@
 /logs/*
 !/logs/.gitkeep
 
+# Large prediction caches and transfer bundles
+/results/forecasting/**/validation_predictions.npz
+/results/forecasting/**/test_predictions.npz
+*.tar.gz
+
 # Python environments and caches
 .venv/
 venv/

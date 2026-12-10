@@ -1,0 +1,1249 @@
+dataset,seed,method,horizon,mse
+Electricity,43,Best Single,1,1484695.875
+Electricity,43,Best Single,2,2091986.75
+Electricity,43,Best Single,3,2502259.0
+Electricity,43,Best Single,4,2714485.0
+Electricity,43,Best Single,5,2792337.25
+Electricity,43,Best Single,6,2885102.0
+Electricity,43,Best Single,7,2841101.5
+Electricity,43,Best Single,8,2835657.25
+Electricity,43,Best Single,9,3003435.5
+Electricity,43,Best Single,10,3110369.0
+Electricity,43,Best Single,11,3103340.5
+Electricity,43,Best Single,12,3210501.75
+Electricity,43,Best Single,13,3338942.0
+Electricity,43,Best Single,14,3372777.0
+Electricity,43,Best Single,15,3413868.0
+Electricity,43,Best Single,16,3413305.5
+Electricity,43,Best Single,17,3548933.0
+Electricity,43,Best Single,18,3412261.0
+Electricity,43,Best Single,19,3436797.25
+Electricity,43,Best Single,20,3743597.5
+Electricity,43,Best Single,21,3536997.5
+Electricity,43,Best Single,22,3297298.25
+Electricity,43,Best Single,23,3490110.0
+Electricity,43,Best Single,24,3452507.5
+Electricity,43,Best Single,25,3686294.0
+Electricity,43,Best Single,26,4055191.5
+Electricity,43,Best Single,27,4468916.5
+Electricity,43,Best Single,28,4688795.5
+Electricity,43,Best Single,29,4643032.0
+Electricity,43,Best Single,30,4772267.0
+Electricity,43,Best Single,31,4676192.5
+Electricity,43,Best Single,32,4613141.5
+Electricity,43,Best Single,33,4739739.0
+Electricity,43,Best Single,34,4882390.0
+Electricity,43,Best Single,35,4889517.5
+Electricity,43,Best Single,36,4897856.0
+Electricity,43,Best Single,37,4988008.5
+Electricity,43,Best Single,38,4992452.5
+Electricity,43,Best Single,39,5051211.5
+Electricity,43,Best Single,40,4952612.5
+Electricity,43,Best Single,41,4984993.0
+Electricity,43,Best Single,42,4999855.0
+Electricity,43,Best Single,43,5125794.5
+Electricity,43,Best Single,44,5239784.0
+Electricity,43,Best Single,45,5082404.0
+Electricity,43,Best Single,46,4930206.0
+Electricity,43,Best Single,47,5044340.0
+Electricity,43,Best Single,48,5072164.0
+Electricity,43,Best Single,49,5274218.0
+Electricity,43,Best Single,50,5511604.5
+Electricity,43,Best Single,51,5748745.0
+Electricity,43,Best Single,52,5908141.0
+Electricity,43,Best Single,53,5925801.5
+Electricity,43,Best Single,54,6040954.5
+Electricity,43,Best Single,55,6075866.5
+Electricity,43,Best Single,56,6007163.0
+Electricity,43,Best Single,57,6116147.0
+Electricity,43,Best Single,58,6245127.5
+Electricity,43,Best Single,59,6223989.0
+Electricity,43,Best Single,60,6284019.0
+Electricity,43,Best Single,61,6212677.5
+Electricity,43,Best Single,62,6302919.5
+Electricity,43,Best Single,63,6279737.5
+Electricity,43,Best Single,64,6181078.0
+Electricity,43,Best Single,65,6233833.0
+Electricity,43,Best Single,66,6266754.0
+Electricity,43,Best Single,67,6330186.5
+Electricity,43,Best Single,68,6295263.5
+Electricity,43,Best Single,69,6285926.0
+Electricity,43,Best Single,70,6188214.5
+Electricity,43,Best Single,71,6231624.0
+Electricity,43,Best Single,72,6400083.5
+Electricity,43,Best Single,73,6540034.5
+Electricity,43,Best Single,74,6800176.0
+Electricity,43,Best Single,75,6963048.5
+Electricity,43,Best Single,76,7126647.5
+Electricity,43,Best Single,77,7085317.5
+Electricity,43,Best Single,78,7194629.0
+Electricity,43,Best Single,79,7182414.5
+Electricity,43,Best Single,80,7129760.0
+Electricity,43,Best Single,81,7194135.0
+Electricity,43,Best Single,82,7307287.5
+Electricity,43,Best Single,83,7304968.0
+Electricity,43,Best Single,84,7405297.5
+Electricity,43,Best Single,85,7417330.5
+Electricity,43,Best Single,86,7572339.5
+Electricity,43,Best Single,87,7545611.0
+Electricity,43,Best Single,88,7516252.0
+Electricity,43,Best Single,89,7466457.0
+Electricity,43,Best Single,90,7443788.0
+Electricity,43,Best Single,91,7526995.0
+Electricity,43,Best Single,92,7537350.0
+Electricity,43,Best Single,93,7446833.0
+Electricity,43,Best Single,94,7400542.5
+Electricity,43,Best Single,95,7467166.0
+Electricity,43,Best Single,96,7603192.0
+Electricity,43,Equal Average,1,1558930.5
+Electricity,43,Equal Average,2,2007840.875
+Electricity,43,Equal Average,3,2278500.25
+Electricity,43,Equal Average,4,2593027.25
+Electricity,43,Equal Average,5,2637012.5
+Electricity,43,Equal Average,6,2821653.0
+Electricity,43,Equal Average,7,2907821.75
+Electricity,43,Equal Average,8,2980282.5
+Electricity,43,Equal Average,9,3089893.0
+Electricity,43,Equal Average,10,3190879.5
+Electricity,43,Equal Average,11,3291614.25
+Electricity,43,Equal Average,12,3147576.75
+Electricity,43,Equal Average,13,3142612.25
+Electricity,43,Equal Average,14,3034489.25
+Electricity,43,Equal Average,15,3167654.0
+Electricity,43,Equal Average,16,3219910.25
+Electricity,43,Equal Average,17,3307792.5
+Electricity,43,Equal Average,18,3390310.25
+Electricity,43,Equal Average,19,3515710.25
+Electricity,43,Equal Average,20,3633295.5
+Electricity,43,Equal Average,21,3597592.75
+Electricity,43,Equal Average,22,3491788.5
+Electricity,43,Equal Average,23,3645460.5
+Electricity,43,Equal Average,24,3708039.0
+Electricity,43,Equal Average,25,3959463.5
+Electricity,43,Equal Average,26,4165423.0
+Electricity,43,Equal Average,27,4381236.5
+Electricity,43,Equal Average,28,4544867.0
+Electricity,43,Equal Average,29,4622010.5
+Electricity,43,Equal Average,30,4742632.5
+Electricity,43,Equal Average,31,4830190.0
+Electricity,43,Equal Average,32,4909410.5
+Electricity,43,Equal Average,33,4998840.5
+Electricity,43,Equal Average,34,5065000.5
+Electricity,43,Equal Average,35,4998215.0
+Electricity,43,Equal Average,36,4973356.0
+Electricity,43,Equal Average,37,4965533.5
+Electricity,43,Equal Average,38,4910730.5
+Electricity,43,Equal Average,39,4929654.0
+Electricity,43,Equal Average,40,4974888.5
+Electricity,43,Equal Average,41,5074195.0
+Electricity,43,Equal Average,42,5120183.5
+Electricity,43,Equal Average,43,5298393.5
+Electricity,43,Equal Average,44,5373116.0
+Electricity,43,Equal Average,45,5273762.0
+Electricity,43,Equal Average,46,5305348.0
+Electricity,43,Equal Average,47,5368533.5
+Electricity,43,Equal Average,48,5407020.0
+Electricity,43,Equal Average,49,5458346.5
+Electricity,43,Equal Average,50,5536987.5
+Electricity,43,Equal Average,51,5635037.5
+Electricity,43,Equal Average,52,5870963.0
+Electricity,43,Equal Average,53,5942855.5
+Electricity,43,Equal Average,54,5984237.0
+Electricity,43,Equal Average,55,6034923.0
+Electricity,43,Equal Average,56,6031719.5
+Electricity,43,Equal Average,57,6048294.0
+Electricity,43,Equal Average,58,6121571.5
+Electricity,43,Equal Average,59,6136206.5
+Electricity,43,Equal Average,60,6073261.5
+Electricity,43,Equal Average,61,5946348.5
+Electricity,43,Equal Average,62,5954541.0
+Electricity,43,Equal Average,63,6032923.5
+Electricity,43,Equal Average,64,6089489.0
+Electricity,43,Equal Average,65,6130695.5
+Electricity,43,Equal Average,66,6127136.5
+Electricity,43,Equal Average,67,6238584.0
+Electricity,43,Equal Average,68,6252618.0
+Electricity,43,Equal Average,69,6319709.5
+Electricity,43,Equal Average,70,6286564.5
+Electricity,43,Equal Average,71,6321519.5
+Electricity,43,Equal Average,72,6358779.0
+Electricity,43,Equal Average,73,6383941.5
+Electricity,43,Equal Average,74,6550505.5
+Electricity,43,Equal Average,75,6608145.5
+Electricity,43,Equal Average,76,6798780.0
+Electricity,43,Equal Average,77,6810542.0
+Electricity,43,Equal Average,78,6923991.5
+Electricity,43,Equal Average,79,6920830.5
+Electricity,43,Equal Average,80,6999983.5
+Electricity,43,Equal Average,81,6945399.0
+Electricity,43,Equal Average,82,7006753.5
+Electricity,43,Equal Average,83,7021196.0
+Electricity,43,Equal Average,84,6942759.5
+Electricity,43,Equal Average,85,6996802.0
+Electricity,43,Equal Average,86,6987629.5
+Electricity,43,Equal Average,87,7040847.5
+Electricity,43,Equal Average,88,7051750.5
+Electricity,43,Equal Average,89,7058335.0
+Electricity,43,Equal Average,90,7013815.5
+Electricity,43,Equal Average,91,7203647.0
+Electricity,43,Equal Average,92,7181638.0
+Electricity,43,Equal Average,93,7148941.0
+Electricity,43,Equal Average,94,7128138.0
+Electricity,43,Equal Average,95,7167458.5
+Electricity,43,Equal Average,96,7252499.5
+Electricity,43,Static Stacking,1,1374251.875
+Electricity,43,Static Stacking,2,1909912.25
+Electricity,43,Static Stacking,3,2190045.5
+Electricity,43,Static Stacking,4,2398004.0
+Electricity,43,Static Stacking,5,2507040.25
+Electricity,43,Static Stacking,6,2661729.25
+Electricity,43,Static Stacking,7,2724999.25
+Electricity,43,Static Stacking,8,2813136.5
+Electricity,43,Static Stacking,9,2981656.75
+Electricity,43,Static Stacking,10,3061564.5
+Electricity,43,Static Stacking,11,3133197.0
+Electricity,43,Static Stacking,12,3132905.0
+Electricity,43,Static Stacking,13,3167214.25
+Electricity,43,Static Stacking,14,3170408.25
+Electricity,43,Static Stacking,15,3262133.5
+Electricity,43,Static Stacking,16,3317824.25
+Electricity,43,Static Stacking,17,3452536.0
+Electricity,43,Static Stacking,18,3495354.75
+Electricity,43,Static Stacking,19,3594043.5
+Electricity,43,Static Stacking,20,3762666.0
+Electricity,43,Static Stacking,21,3618777.0
+Electricity,43,Static Stacking,22,3453376.75
+Electricity,43,Static Stacking,23,3687986.75
+Electricity,43,Static Stacking,24,3672337.5
+Electricity,43,Static Stacking,25,3890124.5
+Electricity,43,Static Stacking,26,4123279.75
+Electricity,43,Static Stacking,27,4509216.5
+Electricity,43,Static Stacking,28,4651727.0
+Electricity,43,Static Stacking,29,4699536.5
+Electricity,43,Static Stacking,30,4852984.5
+Electricity,43,Static Stacking,31,4940401.5
+Electricity,43,Static Stacking,32,4922414.5
+Electricity,43,Static Stacking,33,5060434.5
+Electricity,43,Static Stacking,34,5070399.5
+Electricity,43,Static Stacking,35,5098235.0
+Electricity,43,Static Stacking,36,5087096.0
+Electricity,43,Static Stacking,37,5193296.0
+Electricity,43,Static Stacking,38,5125655.5
+Electricity,43,Static Stacking,39,5207858.5
+Electricity,43,Static Stacking,40,5141314.5
+Electricity,43,Static Stacking,41,5278093.5
+Electricity,43,Static Stacking,42,5235224.0
+Electricity,43,Static Stacking,43,5379820.5
+Electricity,43,Static Stacking,44,5501223.0
+Electricity,43,Static Stacking,45,5326468.0
+Electricity,43,Static Stacking,46,5190627.0
+Electricity,43,Static Stacking,47,5323994.0
+Electricity,43,Static Stacking,48,5325525.0
+Electricity,43,Static Stacking,49,5415786.5
+Electricity,43,Static Stacking,50,5566387.0
+Electricity,43,Static Stacking,51,5776380.0
+Electricity,43,Static Stacking,52,5974013.5
+Electricity,43,Static Stacking,53,6008255.5
+Electricity,43,Static Stacking,54,6028810.0
+Electricity,43,Static Stacking,55,6081692.0
+Electricity,43,Static Stacking,56,6095845.0
+Electricity,43,Static Stacking,57,6122877.0
+Electricity,43,Static Stacking,58,6155585.5
+Electricity,43,Static Stacking,59,6166155.0
+Electricity,43,Static Stacking,60,6200066.0
+Electricity,43,Static Stacking,61,6095185.5
+Electricity,43,Static Stacking,62,6115852.0
+Electricity,43,Static Stacking,63,6185413.0
+Electricity,43,Static Stacking,64,6149591.0
+Electricity,43,Static Stacking,65,6162008.0
+Electricity,43,Static Stacking,66,6185721.5
+Electricity,43,Static Stacking,67,6253856.5
+Electricity,43,Static Stacking,68,6288282.5
+Electricity,43,Static Stacking,69,6237455.5
+Electricity,43,Static Stacking,70,6205274.5
+Electricity,43,Static Stacking,71,6253241.5
+Electricity,43,Static Stacking,72,6327021.0
+Electricity,43,Static Stacking,73,6374311.0
+Electricity,43,Static Stacking,74,6562321.5
+Electricity,43,Static Stacking,75,6693923.0
+Electricity,43,Static Stacking,76,6786325.5
+Electricity,43,Static Stacking,77,6806593.0
+Electricity,43,Static Stacking,78,6909526.0
+Electricity,43,Static Stacking,79,6911117.0
+Electricity,43,Static Stacking,80,6950640.5
+Electricity,43,Static Stacking,81,6956998.5
+Electricity,43,Static Stacking,82,7016010.5
+Electricity,43,Static Stacking,83,7022895.5
+Electricity,43,Static Stacking,84,7076995.0
+Electricity,43,Static Stacking,85,7038771.5
+Electricity,43,Static Stacking,86,7082674.0
+Electricity,43,Static Stacking,87,7107472.0
+Electricity,43,Static Stacking,88,7154088.5
+Electricity,43,Static Stacking,89,7128479.5
+Electricity,43,Static Stacking,90,7135070.5
+Electricity,43,Static Stacking,91,7268011.0
+Electricity,43,Static Stacking,92,7273626.5
+Electricity,43,Static Stacking,93,7214326.0
+Electricity,43,Static Stacking,94,7142209.5
+Electricity,43,Static Stacking,95,7235360.0
+Electricity,43,Static Stacking,96,7287727.5
+Electricity,43,Online Error Weighting,1,1359150.25
+Electricity,43,Online Error Weighting,2,1835375.625
+Electricity,43,Online Error Weighting,3,2102124.0
+Electricity,43,Online Error Weighting,4,2369370.75
+Electricity,43,Online Error Weighting,5,2424072.5
+Electricity,43,Online Error Weighting,6,2579868.25
+Electricity,43,Online Error Weighting,7,2667680.5
+Electricity,43,Online Error Weighting,8,2729186.25
+Electricity,43,Online Error Weighting,9,2809982.75
+Electricity,43,Online Error Weighting,10,2927066.25
+Electricity,43,Online Error Weighting,11,2967587.0
+Electricity,43,Online Error Weighting,12,2924164.0
+Electricity,43,Online Error Weighting,13,2922654.5
+Electricity,43,Online Error Weighting,14,2868200.75
+Electricity,43,Online Error Weighting,15,2955088.0
+Electricity,43,Online Error Weighting,16,2960388.5
+Electricity,43,Online Error Weighting,17,3019530.25
+Electricity,43,Online Error Weighting,18,3080894.5
+Electricity,43,Online Error Weighting,19,3167151.75
+Electricity,43,Online Error Weighting,20,3283730.0
+Electricity,43,Online Error Weighting,21,3261072.5
+Electricity,43,Online Error Weighting,22,3196501.5
+Electricity,43,Online Error Weighting,23,3319255.75
+Electricity,43,Online Error Weighting,24,3395044.5
+Electricity,43,Online Error Weighting,25,3693417.75
+Electricity,43,Online Error Weighting,26,3967046.25
+Electricity,43,Online Error Weighting,27,4143407.5
+Electricity,43,Online Error Weighting,28,4292993.5
+Electricity,43,Online Error Weighting,29,4349476.0
+Electricity,43,Online Error Weighting,30,4446822.5
+Electricity,43,Online Error Weighting,31,4545065.5
+Electricity,43,Online Error Weighting,32,4630496.0
+Electricity,43,Online Error Weighting,33,4723627.0
+Electricity,43,Online Error Weighting,34,4777906.5
+Electricity,43,Online Error Weighting,35,4734664.5
+Electricity,43,Online Error Weighting,36,4734610.0
+Electricity,43,Online Error Weighting,37,4762043.0
+Electricity,43,Online Error Weighting,38,4728782.0
+Electricity,43,Online Error Weighting,39,4730513.0
+Electricity,43,Online Error Weighting,40,4713219.5
+Electricity,43,Online Error Weighting,41,4785031.5
+Electricity,43,Online Error Weighting,42,4812023.0
+Electricity,43,Online Error Weighting,43,4953311.5
+Electricity,43,Online Error Weighting,44,5007993.5
+Electricity,43,Online Error Weighting,45,4946242.0
+Electricity,43,Online Error Weighting,46,4977286.5
+Electricity,43,Online Error Weighting,47,5033833.5
+Electricity,43,Online Error Weighting,48,5073081.0
+Electricity,43,Online Error Weighting,49,5195933.5
+Electricity,43,Online Error Weighting,50,5336473.5
+Electricity,43,Online Error Weighting,51,5425549.0
+Electricity,43,Online Error Weighting,52,5591307.5
+Electricity,43,Online Error Weighting,53,5643487.0
+Electricity,43,Online Error Weighting,54,5672756.5
+Electricity,43,Online Error Weighting,55,5746723.0
+Electricity,43,Online Error Weighting,56,5765443.0
+Electricity,43,Online Error Weighting,57,5805024.0
+Electricity,43,Online Error Weighting,58,5839075.5
+Electricity,43,Online Error Weighting,59,5843048.0
+Electricity,43,Online Error Weighting,60,5859296.5
+Electricity,43,Online Error Weighting,61,5758581.5
+Electricity,43,Online Error Weighting,62,5799472.0
+Electricity,43,Online Error Weighting,63,5846254.5
+Electricity,43,Online Error Weighting,64,5862161.5
+Electricity,43,Online Error Weighting,65,5874016.5
+Electricity,43,Online Error Weighting,66,5885604.5
+Electricity,43,Online Error Weighting,67,5978017.5
+Electricity,43,Online Error Weighting,68,5994381.0
+Electricity,43,Online Error Weighting,69,6068467.0
+Electricity,43,Online Error Weighting,70,6056486.0
+Electricity,43,Online Error Weighting,71,6102870.0
+Electricity,43,Online Error Weighting,72,6136369.0
+Electricity,43,Online Error Weighting,73,6239421.5
+Electricity,43,Online Error Weighting,74,6439221.0
+Electricity,43,Online Error Weighting,75,6483786.0
+Electricity,43,Online Error Weighting,76,6634295.0
+Electricity,43,Online Error Weighting,77,6626089.0
+Electricity,43,Online Error Weighting,78,6696757.0
+Electricity,43,Online Error Weighting,79,6708425.5
+Electricity,43,Online Error Weighting,80,6799253.0
+Electricity,43,Online Error Weighting,81,6777555.0
+Electricity,43,Online Error Weighting,82,6799383.5
+Electricity,43,Online Error Weighting,83,6798223.5
+Electricity,43,Online Error Weighting,84,6760757.5
+Electricity,43,Online Error Weighting,85,6816848.0
+Electricity,43,Online Error Weighting,86,6855469.5
+Electricity,43,Online Error Weighting,87,6905049.5
+Electricity,43,Online Error Weighting,88,6879947.0
+Electricity,43,Online Error Weighting,89,6897089.0
+Electricity,43,Online Error Weighting,90,6881316.0
+Electricity,43,Online Error Weighting,91,7022503.5
+Electricity,43,Online Error Weighting,92,7025887.0
+Electricity,43,Online Error Weighting,93,7017072.0
+Electricity,43,Online Error Weighting,94,7012833.5
+Electricity,43,Online Error Weighting,95,7072095.0
+Electricity,43,Online Error Weighting,96,7152588.0
+Electricity,43,Static Residual Calibration,1,1551129.625
+Electricity,43,Static Residual Calibration,2,2064678.5
+Electricity,43,Static Residual Calibration,3,2352279.25
+Electricity,43,Static Residual Calibration,4,2530293.0
+Electricity,43,Static Residual Calibration,5,2567018.0
+Electricity,43,Static Residual Calibration,6,2730870.0
+Electricity,43,Static Residual Calibration,7,2742983.5
+Electricity,43,Static Residual Calibration,8,2778484.75
+Electricity,43,Static Residual Calibration,9,2979130.75
+Electricity,43,Static Residual Calibration,10,3022229.75
+Electricity,43,Static Residual Calibration,11,3124528.0
+Electricity,43,Static Residual Calibration,12,3142246.0
+Electricity,43,Static Residual Calibration,13,3115209.5
+Electricity,43,Static Residual Calibration,14,3142357.75
+Electricity,43,Static Residual Calibration,15,3334823.75
+Electricity,43,Static Residual Calibration,16,3374935.0
+Electricity,43,Static Residual Calibration,17,3594916.0
+Electricity,43,Static Residual Calibration,18,3643432.75
+Electricity,43,Static Residual Calibration,19,3807889.25
+Electricity,43,Static Residual Calibration,20,4018145.75
+Electricity,43,Static Residual Calibration,21,3697007.25
+Electricity,43,Static Residual Calibration,22,3409521.0
+Electricity,43,Static Residual Calibration,23,3769336.0
+Electricity,43,Static Residual Calibration,24,3762380.5
+Electricity,43,Static Residual Calibration,25,3858581.0
+Electricity,43,Static Residual Calibration,26,4046940.0
+Electricity,43,Static Residual Calibration,27,4535177.5
+Electricity,43,Static Residual Calibration,28,4630579.5
+Electricity,43,Static Residual Calibration,29,4612507.5
+Electricity,43,Static Residual Calibration,30,4748290.0
+Electricity,43,Static Residual Calibration,31,4752783.0
+Electricity,43,Static Residual Calibration,32,4679301.0
+Electricity,43,Static Residual Calibration,33,4780353.0
+Electricity,43,Static Residual Calibration,34,4768981.0
+Electricity,43,Static Residual Calibration,35,4822359.5
+Electricity,43,Static Residual Calibration,36,4859935.0
+Electricity,43,Static Residual Calibration,37,4945613.0
+Electricity,43,Static Residual Calibration,38,4914605.0
+Electricity,43,Static Residual Calibration,39,5033085.0
+Electricity,43,Static Residual Calibration,40,4968209.5
+Electricity,43,Static Residual Calibration,41,5163585.5
+Electricity,43,Static Residual Calibration,42,5129633.5
+Electricity,43,Static Residual Calibration,43,5388933.5
+Electricity,43,Static Residual Calibration,44,5544072.0
+Electricity,43,Static Residual Calibration,45,5215218.5
+Electricity,43,Static Residual Calibration,46,5012687.5
+Electricity,43,Static Residual Calibration,47,5216012.0
+Electricity,43,Static Residual Calibration,48,5309800.5
+Electricity,43,Static Residual Calibration,49,5295817.5
+Electricity,43,Static Residual Calibration,50,5401467.0
+Electricity,43,Static Residual Calibration,51,5659887.5
+Electricity,43,Static Residual Calibration,52,5918690.0
+Electricity,43,Static Residual Calibration,53,5929935.0
+Electricity,43,Static Residual Calibration,54,5945692.0
+Electricity,43,Static Residual Calibration,55,5919993.5
+Electricity,43,Static Residual Calibration,56,5887957.0
+Electricity,43,Static Residual Calibration,57,5858627.0
+Electricity,43,Static Residual Calibration,58,5896080.0
+Electricity,43,Static Residual Calibration,59,5953616.5
+Electricity,43,Static Residual Calibration,60,5979235.5
+Electricity,43,Static Residual Calibration,61,5820764.5
+Electricity,43,Static Residual Calibration,62,5873487.0
+Electricity,43,Static Residual Calibration,63,5998923.5
+Electricity,43,Static Residual Calibration,64,5989324.0
+Electricity,43,Static Residual Calibration,65,6028939.5
+Electricity,43,Static Residual Calibration,66,6035032.0
+Electricity,43,Static Residual Calibration,67,6168946.5
+Electricity,43,Static Residual Calibration,68,6155581.5
+Electricity,43,Static Residual Calibration,69,6038312.0
+Electricity,43,Static Residual Calibration,70,5957804.5
+Electricity,43,Static Residual Calibration,71,6026749.5
+Electricity,43,Static Residual Calibration,72,6154349.5
+Electricity,43,Static Residual Calibration,73,6129065.5
+Electricity,43,Static Residual Calibration,74,6292592.5
+Electricity,43,Static Residual Calibration,75,6487971.5
+Electricity,43,Static Residual Calibration,76,6613804.0
+Electricity,43,Static Residual Calibration,77,6620926.0
+Electricity,43,Static Residual Calibration,78,6799722.5
+Electricity,43,Static Residual Calibration,79,6716992.5
+Electricity,43,Static Residual Calibration,80,6728977.0
+Electricity,43,Static Residual Calibration,81,6696462.0
+Electricity,43,Static Residual Calibration,82,6773809.0
+Electricity,43,Static Residual Calibration,83,6788847.5
+Electricity,43,Static Residual Calibration,84,6863206.5
+Electricity,43,Static Residual Calibration,85,6802244.0
+Electricity,43,Static Residual Calibration,86,6852975.0
+Electricity,43,Static Residual Calibration,87,6934530.0
+Electricity,43,Static Residual Calibration,88,7023800.0
+Electricity,43,Static Residual Calibration,89,6973461.0
+Electricity,43,Static Residual Calibration,90,6992137.5
+Electricity,43,Static Residual Calibration,91,7217825.0
+Electricity,43,Static Residual Calibration,92,7154542.0
+Electricity,43,Static Residual Calibration,93,7032372.0
+Electricity,43,Static Residual Calibration,94,6898467.0
+Electricity,43,Static Residual Calibration,95,7034346.0
+Electricity,43,Static Residual Calibration,96,7156484.5
+Electricity,43,Static Horizon Calibration,1,1519524.375
+Electricity,43,Static Horizon Calibration,2,2024405.625
+Electricity,43,Static Horizon Calibration,3,2292850.25
+Electricity,43,Static Horizon Calibration,4,2479554.5
+Electricity,43,Static Horizon Calibration,5,2543956.75
+Electricity,43,Static Horizon Calibration,6,2707199.25
+Electricity,43,Static Horizon Calibration,7,2725550.25
+Electricity,43,Static Horizon Calibration,8,2781914.0
+Electricity,43,Static Horizon Calibration,9,2989704.0
+Electricity,43,Static Horizon Calibration,10,3032873.0
+Electricity,43,Static Horizon Calibration,11,3137269.75
+Electricity,43,Static Horizon Calibration,12,3110294.75
+Electricity,43,Static Horizon Calibration,13,3104994.0
+Electricity,43,Static Horizon Calibration,14,3113890.0
+Electricity,43,Static Horizon Calibration,15,3291816.75
+Electricity,43,Static Horizon Calibration,16,3357582.25
+Electricity,43,Static Horizon Calibration,17,3560333.5
+Electricity,43,Static Horizon Calibration,18,3631070.75
+Electricity,43,Static Horizon Calibration,19,3800794.5
+Electricity,43,Static Horizon Calibration,20,3998220.0
+Electricity,43,Static Horizon Calibration,21,3727201.5
+Electricity,43,Static Horizon Calibration,22,3465879.5
+Electricity,43,Static Horizon Calibration,23,3820146.0
+Electricity,43,Static Horizon Calibration,24,3797642.75
+Electricity,43,Static Horizon Calibration,25,3946225.25
+Electricity,43,Static Horizon Calibration,26,4048818.0
+Electricity,43,Static Horizon Calibration,27,4574165.0
+Electricity,43,Static Horizon Calibration,28,4679397.5
+Electricity,43,Static Horizon Calibration,29,4685500.5
+Electricity,43,Static Horizon Calibration,30,4830681.5
+Electricity,43,Static Horizon Calibration,31,4805907.0
+Electricity,43,Static Horizon Calibration,32,4702589.5
+Electricity,43,Static Horizon Calibration,33,4824254.0
+Electricity,43,Static Horizon Calibration,34,4831428.5
+Electricity,43,Static Horizon Calibration,35,4860068.5
+Electricity,43,Static Horizon Calibration,36,4884306.5
+Electricity,43,Static Horizon Calibration,37,4951641.5
+Electricity,43,Static Horizon Calibration,38,4916572.5
+Electricity,43,Static Horizon Calibration,39,5051439.5
+Electricity,43,Static Horizon Calibration,40,5028400.5
+Electricity,43,Static Horizon Calibration,41,5232940.5
+Electricity,43,Static Horizon Calibration,42,5177455.0
+Electricity,43,Static Horizon Calibration,43,5447026.5
+Electricity,43,Static Horizon Calibration,44,5625778.5
+Electricity,43,Static Horizon Calibration,45,5284482.0
+Electricity,43,Static Horizon Calibration,46,5113271.0
+Electricity,43,Static Horizon Calibration,47,5323518.5
+Electricity,43,Static Horizon Calibration,48,5384876.0
+Electricity,43,Static Horizon Calibration,49,5345484.5
+Electricity,43,Static Horizon Calibration,50,5435431.0
+Electricity,43,Static Horizon Calibration,51,5716336.5
+Electricity,43,Static Horizon Calibration,52,5995775.5
+Electricity,43,Static Horizon Calibration,53,6002158.0
+Electricity,43,Static Horizon Calibration,54,6006152.0
+Electricity,43,Static Horizon Calibration,55,5962949.0
+Electricity,43,Static Horizon Calibration,56,5929827.5
+Electricity,43,Static Horizon Calibration,57,5877614.5
+Electricity,43,Static Horizon Calibration,58,5911875.5
+Electricity,43,Static Horizon Calibration,59,5978448.0
+Electricity,43,Static Horizon Calibration,60,5996163.0
+Electricity,43,Static Horizon Calibration,61,5825033.0
+Electricity,43,Static Horizon Calibration,62,5885450.5
+Electricity,43,Static Horizon Calibration,63,6031948.0
+Electricity,43,Static Horizon Calibration,64,6026790.0
+Electricity,43,Static Horizon Calibration,65,6078457.0
+Electricity,43,Static Horizon Calibration,66,6086913.5
+Electricity,43,Static Horizon Calibration,67,6235612.0
+Electricity,43,Static Horizon Calibration,68,6223990.5
+Electricity,43,Static Horizon Calibration,69,6070584.5
+Electricity,43,Static Horizon Calibration,70,5974708.0
+Electricity,43,Static Horizon Calibration,71,6052438.0
+Electricity,43,Static Horizon Calibration,72,6180710.5
+Electricity,43,Static Horizon Calibration,73,6226773.5
+Electricity,43,Static Horizon Calibration,74,6374446.5
+Electricity,43,Static Horizon Calibration,75,6489220.5
+Electricity,43,Static Horizon Calibration,76,6602375.0
+Electricity,43,Static Horizon Calibration,77,6593446.5
+Electricity,43,Static Horizon Calibration,78,6771027.0
+Electricity,43,Static Horizon Calibration,79,6723517.5
+Electricity,43,Static Horizon Calibration,80,6765272.5
+Electricity,43,Static Horizon Calibration,81,6744133.5
+Electricity,43,Static Horizon Calibration,82,6783534.5
+Electricity,43,Static Horizon Calibration,83,6807303.0
+Electricity,43,Static Horizon Calibration,84,6899576.5
+Electricity,43,Static Horizon Calibration,85,6821609.0
+Electricity,43,Static Horizon Calibration,86,6862937.5
+Electricity,43,Static Horizon Calibration,87,6948437.0
+Electricity,43,Static Horizon Calibration,88,7030536.0
+Electricity,43,Static Horizon Calibration,89,6993816.5
+Electricity,43,Static Horizon Calibration,90,7080146.0
+Electricity,43,Static Horizon Calibration,91,7265574.5
+Electricity,43,Static Horizon Calibration,92,7196351.5
+Electricity,43,Static Horizon Calibration,93,7068518.5
+Electricity,43,Static Horizon Calibration,94,6926421.0
+Electricity,43,Static Horizon Calibration,95,7084413.0
+Electricity,43,Static Horizon Calibration,96,7240960.5
+Electricity,43,HARC-Base,1,1551129.625
+Electricity,43,HARC-Base,2,2064678.5
+Electricity,43,HARC-Base,3,2352279.25
+Electricity,43,HARC-Base,4,2530293.0
+Electricity,43,HARC-Base,5,2567018.0
+Electricity,43,HARC-Base,6,2730870.0
+Electricity,43,HARC-Base,7,2742983.5
+Electricity,43,HARC-Base,8,2778484.75
+Electricity,43,HARC-Base,9,2979130.75
+Electricity,43,HARC-Base,10,3022229.75
+Electricity,43,HARC-Base,11,3124528.0
+Electricity,43,HARC-Base,12,3142246.0
+Electricity,43,HARC-Base,13,3115209.5
+Electricity,43,HARC-Base,14,3142357.75
+Electricity,43,HARC-Base,15,3334823.75
+Electricity,43,HARC-Base,16,3374935.0
+Electricity,43,HARC-Base,17,3594916.0
+Electricity,43,HARC-Base,18,3643432.75
+Electricity,43,HARC-Base,19,3807889.25
+Electricity,43,HARC-Base,20,4018145.75
+Electricity,43,HARC-Base,21,3697007.25
+Electricity,43,HARC-Base,22,3409521.0
+Electricity,43,HARC-Base,23,3769336.0
+Electricity,43,HARC-Base,24,3762380.5
+Electricity,43,HARC-Base,25,3858581.0
+Electricity,43,HARC-Base,26,4046940.0
+Electricity,43,HARC-Base,27,4535177.5
+Electricity,43,HARC-Base,28,4630579.5
+Electricity,43,HARC-Base,29,4612507.5
+Electricity,43,HARC-Base,30,4748290.0
+Electricity,43,HARC-Base,31,4752783.0
+Electricity,43,HARC-Base,32,4679301.0
+Electricity,43,HARC-Base,33,4780353.0
+Electricity,43,HARC-Base,34,4768981.0
+Electricity,43,HARC-Base,35,4822359.5
+Electricity,43,HARC-Base,36,4859935.0
+Electricity,43,HARC-Base,37,4945613.0
+Electricity,43,HARC-Base,38,4914605.0
+Electricity,43,HARC-Base,39,5033085.0
+Electricity,43,HARC-Base,40,4968209.5
+Electricity,43,HARC-Base,41,5163585.5
+Electricity,43,HARC-Base,42,5129633.5
+Electricity,43,HARC-Base,43,5388933.5
+Electricity,43,HARC-Base,44,5544072.0
+Electricity,43,HARC-Base,45,5215218.5
+Electricity,43,HARC-Base,46,5012687.5
+Electricity,43,HARC-Base,47,5216012.0
+Electricity,43,HARC-Base,48,5309800.5
+Electricity,43,HARC-Base,49,5295817.5
+Electricity,43,HARC-Base,50,5401467.0
+Electricity,43,HARC-Base,51,5659887.5
+Electricity,43,HARC-Base,52,5918690.0
+Electricity,43,HARC-Base,53,5929935.0
+Electricity,43,HARC-Base,54,5945692.0
+Electricity,43,HARC-Base,55,5919993.5
+Electricity,43,HARC-Base,56,5887957.0
+Electricity,43,HARC-Base,57,5858627.0
+Electricity,43,HARC-Base,58,5896080.0
+Electricity,43,HARC-Base,59,5953616.5
+Electricity,43,HARC-Base,60,5979235.5
+Electricity,43,HARC-Base,61,5820764.5
+Electricity,43,HARC-Base,62,5873487.0
+Electricity,43,HARC-Base,63,5998923.5
+Electricity,43,HARC-Base,64,5989324.0
+Electricity,43,HARC-Base,65,6028939.5
+Electricity,43,HARC-Base,66,6035032.0
+Electricity,43,HARC-Base,67,6168946.5
+Electricity,43,HARC-Base,68,6155581.5
+Electricity,43,HARC-Base,69,6038312.0
+Electricity,43,HARC-Base,70,5957804.5
+Electricity,43,HARC-Base,71,6026749.5
+Electricity,43,HARC-Base,72,6154349.5
+Electricity,43,HARC-Base,73,6129065.5
+Electricity,43,HARC-Base,74,6292592.5
+Electricity,43,HARC-Base,75,6487971.5
+Electricity,43,HARC-Base,76,6613804.0
+Electricity,43,HARC-Base,77,6620926.0
+Electricity,43,HARC-Base,78,6799722.5
+Electricity,43,HARC-Base,79,6716992.5
+Electricity,43,HARC-Base,80,6728977.0
+Electricity,43,HARC-Base,81,6696462.0
+Electricity,43,HARC-Base,82,6773809.0
+Electricity,43,HARC-Base,83,6788847.5
+Electricity,43,HARC-Base,84,6863206.5
+Electricity,43,HARC-Base,85,6802244.0
+Electricity,43,HARC-Base,86,6852975.0
+Electricity,43,HARC-Base,87,6934530.0
+Electricity,43,HARC-Base,88,7023800.0
+Electricity,43,HARC-Base,89,6973461.0
+Electricity,43,HARC-Base,90,6992137.5
+Electricity,43,HARC-Base,91,7217825.0
+Electricity,43,HARC-Base,92,7154542.0
+Electricity,43,HARC-Base,93,7032372.0
+Electricity,43,HARC-Base,94,6898467.0
+Electricity,43,HARC-Base,95,7034346.0
+Electricity,43,HARC-Base,96,7156484.5
+Electricity,43,HARC-Horizon,1,1382022.25
+Electricity,43,HARC-Horizon,2,1887353.125
+Electricity,43,HARC-Horizon,3,2213474.5
+Electricity,43,HARC-Horizon,4,2366434.25
+Electricity,43,HARC-Horizon,5,2472668.75
+Electricity,43,HARC-Horizon,6,2569224.25
+Electricity,43,HARC-Horizon,7,2564285.75
+Electricity,43,HARC-Horizon,8,2612372.0
+Electricity,43,HARC-Horizon,9,2818736.75
+Electricity,43,HARC-Horizon,10,2868534.5
+Electricity,43,HARC-Horizon,11,2923212.75
+Electricity,43,HARC-Horizon,12,2950773.25
+Electricity,43,HARC-Horizon,13,2952153.75
+Electricity,43,HARC-Horizon,14,2948992.25
+Electricity,43,HARC-Horizon,15,3034177.5
+Electricity,43,HARC-Horizon,16,3047439.25
+Electricity,43,HARC-Horizon,17,3155908.5
+Electricity,43,HARC-Horizon,18,3144760.75
+Electricity,43,HARC-Horizon,19,3232922.5
+Electricity,43,HARC-Horizon,20,3383453.75
+Electricity,43,HARC-Horizon,21,3226525.0
+Electricity,43,HARC-Horizon,22,3103325.25
+Electricity,43,HARC-Horizon,23,3284491.0
+Electricity,43,HARC-Horizon,24,3301518.5
+Electricity,43,HARC-Horizon,25,3637216.25
+Electricity,43,HARC-Horizon,26,3862240.0
+Electricity,43,HARC-Horizon,27,4328785.5
+Electricity,43,HARC-Horizon,28,4499374.5
+Electricity,43,HARC-Horizon,29,4537746.0
+Electricity,43,HARC-Horizon,30,4638653.0
+Electricity,43,HARC-Horizon,31,4564939.5
+Electricity,43,HARC-Horizon,32,4485897.0
+Electricity,43,HARC-Horizon,33,4618139.0
+Electricity,43,HARC-Horizon,34,4681236.0
+Electricity,43,HARC-Horizon,35,4722282.5
+Electricity,43,HARC-Horizon,36,4769489.0
+Electricity,43,HARC-Horizon,37,4742567.5
+Electricity,43,HARC-Horizon,38,4760555.0
+Electricity,43,HARC-Horizon,39,4846667.0
+Electricity,43,HARC-Horizon,40,4808489.0
+Electricity,43,HARC-Horizon,41,4892069.0
+Electricity,43,HARC-Horizon,42,4833227.0
+Electricity,43,HARC-Horizon,43,4978412.0
+Electricity,43,HARC-Horizon,44,5064869.0
+Electricity,43,HARC-Horizon,45,4885234.0
+Electricity,43,HARC-Horizon,46,4820358.0
+Electricity,43,HARC-Horizon,47,4926493.5
+Electricity,43,HARC-Horizon,48,5005953.0
+Electricity,43,HARC-Horizon,49,5169616.0
+Electricity,43,HARC-Horizon,50,5341600.0
+Electricity,43,HARC-Horizon,51,5642326.5
+Electricity,43,HARC-Horizon,52,5897370.5
+Electricity,43,HARC-Horizon,53,5908817.0
+Electricity,43,HARC-Horizon,54,5956266.5
+Electricity,43,HARC-Horizon,55,5869152.5
+Electricity,43,HARC-Horizon,56,5839354.0
+Electricity,43,HARC-Horizon,57,5845925.0
+Electricity,43,HARC-Horizon,58,5941337.0
+Electricity,43,HARC-Horizon,59,5986533.5
+Electricity,43,HARC-Horizon,60,5942295.5
+Electricity,43,HARC-Horizon,61,5874379.5
+Electricity,43,HARC-Horizon,62,5889110.0
+Electricity,43,HARC-Horizon,63,5980290.5
+Electricity,43,HARC-Horizon,64,5969430.0
+Electricity,43,HARC-Horizon,65,5977900.5
+Electricity,43,HARC-Horizon,66,5947498.5
+Electricity,43,HARC-Horizon,67,6101408.5
+Electricity,43,HARC-Horizon,68,6068995.5
+Electricity,43,HARC-Horizon,69,6005156.0
+Electricity,43,HARC-Horizon,70,6029127.0
+Electricity,43,HARC-Horizon,71,6084380.5
+Electricity,43,HARC-Horizon,72,6255829.5
+Electricity,43,HARC-Horizon,73,6439579.5
+Electricity,43,HARC-Horizon,74,6506426.0
+Electricity,43,HARC-Horizon,75,6740057.5
+Electricity,43,HARC-Horizon,76,6854823.5
+Electricity,43,HARC-Horizon,77,6888256.5
+Electricity,43,HARC-Horizon,78,7009664.0
+Electricity,43,HARC-Horizon,79,6950959.0
+Electricity,43,HARC-Horizon,80,6939011.5
+Electricity,43,HARC-Horizon,81,6966078.5
+Electricity,43,HARC-Horizon,82,7033823.0
+Electricity,43,HARC-Horizon,83,7076749.0
+Electricity,43,HARC-Horizon,84,7121396.0
+Electricity,43,HARC-Horizon,85,7050293.0
+Electricity,43,HARC-Horizon,86,7070667.5
+Electricity,43,HARC-Horizon,87,7133205.0
+Electricity,43,HARC-Horizon,88,7164655.0
+Electricity,43,HARC-Horizon,89,7095552.5
+Electricity,43,HARC-Horizon,90,7127447.0
+Electricity,43,HARC-Horizon,91,7264163.5
+Electricity,43,HARC-Horizon,92,7160551.0
+Electricity,43,HARC-Horizon,93,7141300.5
+Electricity,43,HARC-Horizon,94,7135214.0
+Electricity,43,HARC-Horizon,95,7243850.0
+Electricity,43,HARC-Horizon,96,7371047.0
+Electricity,43,HARC-Gated,1,1382022.25
+Electricity,43,HARC-Gated,2,1887353.125
+Electricity,43,HARC-Gated,3,2213474.5
+Electricity,43,HARC-Gated,4,2366434.25
+Electricity,43,HARC-Gated,5,2472668.75
+Electricity,43,HARC-Gated,6,2569224.25
+Electricity,43,HARC-Gated,7,2564285.75
+Electricity,43,HARC-Gated,8,2612372.0
+Electricity,43,HARC-Gated,9,2818736.75
+Electricity,43,HARC-Gated,10,2868534.5
+Electricity,43,HARC-Gated,11,2923212.75
+Electricity,43,HARC-Gated,12,2950773.25
+Electricity,43,HARC-Gated,13,2952153.75
+Electricity,43,HARC-Gated,14,2948992.25
+Electricity,43,HARC-Gated,15,3034177.5
+Electricity,43,HARC-Gated,16,3047439.25
+Electricity,43,HARC-Gated,17,3155908.5
+Electricity,43,HARC-Gated,18,3144760.75
+Electricity,43,HARC-Gated,19,3232922.5
+Electricity,43,HARC-Gated,20,3383453.75
+Electricity,43,HARC-Gated,21,3226525.0
+Electricity,43,HARC-Gated,22,3103325.25
+Electricity,43,HARC-Gated,23,3284491.0
+Electricity,43,HARC-Gated,24,3301518.5
+Electricity,43,HARC-Gated,25,3637216.25
+Electricity,43,HARC-Gated,26,3862240.0
+Electricity,43,HARC-Gated,27,4328785.5
+Electricity,43,HARC-Gated,28,4499374.5
+Electricity,43,HARC-Gated,29,4537746.0
+Electricity,43,HARC-Gated,30,4638653.0
+Electricity,43,HARC-Gated,31,4564939.5
+Electricity,43,HARC-Gated,32,4485897.0
+Electricity,43,HARC-Gated,33,4618139.0
+Electricity,43,HARC-Gated,34,4681236.0
+Electricity,43,HARC-Gated,35,4722282.5
+Electricity,43,HARC-Gated,36,4769489.0
+Electricity,43,HARC-Gated,37,4742567.5
+Electricity,43,HARC-Gated,38,4760555.0
+Electricity,43,HARC-Gated,39,4846667.0
+Electricity,43,HARC-Gated,40,4808489.0
+Electricity,43,HARC-Gated,41,4892069.0
+Electricity,43,HARC-Gated,42,4833227.0
+Electricity,43,HARC-Gated,43,4978412.0
+Electricity,43,HARC-Gated,44,5064869.0
+Electricity,43,HARC-Gated,45,4885234.0
+Electricity,43,HARC-Gated,46,4820358.0
+Electricity,43,HARC-Gated,47,4926493.5
+Electricity,43,HARC-Gated,48,5005953.0
+Electricity,43,HARC-Gated,49,5169616.0
+Electricity,43,HARC-Gated,50,5341600.0
+Electricity,43,HARC-Gated,51,5642326.5
+Electricity,43,HARC-Gated,52,5897370.5
+Electricity,43,HARC-Gated,53,5908817.0
+Electricity,43,HARC-Gated,54,5956266.5
+Electricity,43,HARC-Gated,55,5869152.5
+Electricity,43,HARC-Gated,56,5839354.0
+Electricity,43,HARC-Gated,57,5845925.0
+Electricity,43,HARC-Gated,58,5941337.0
+Electricity,43,HARC-Gated,59,5986533.5
+Electricity,43,HARC-Gated,60,5942295.5
+Electricity,43,HARC-Gated,61,5874379.5
+Electricity,43,HARC-Gated,62,5889110.0
+Electricity,43,HARC-Gated,63,5980290.5
+Electricity,43,HARC-Gated,64,5969430.0
+Electricity,43,HARC-Gated,65,5977900.5
+Electricity,43,HARC-Gated,66,5947498.5
+Electricity,43,HARC-Gated,67,6101408.5
+Electricity,43,HARC-Gated,68,6068995.5
+Electricity,43,HARC-Gated,69,6005156.0
+Electricity,43,HARC-Gated,70,6029127.0
+Electricity,43,HARC-Gated,71,6084380.5
+Electricity,43,HARC-Gated,72,6255829.5
+Electricity,43,HARC-Gated,73,6368841.0
+Electricity,43,HARC-Gated,74,6473355.5
+Electricity,43,HARC-Gated,75,6661470.0
+Electricity,43,HARC-Gated,76,6786584.5
+Electricity,43,HARC-Gated,77,6817406.5
+Electricity,43,HARC-Gated,78,6929145.5
+Electricity,43,HARC-Gated,79,6883680.5
+Electricity,43,HARC-Gated,80,6899283.5
+Electricity,43,HARC-Gated,81,6906066.5
+Electricity,43,HARC-Gated,82,6970181.0
+Electricity,43,HARC-Gated,83,6997640.0
+Electricity,43,HARC-Gated,84,7023096.5
+Electricity,43,HARC-Gated,85,6983654.5
+Electricity,43,HARC-Gated,86,6993056.5
+Electricity,43,HARC-Gated,87,7054933.5
+Electricity,43,HARC-Gated,88,7097590.0
+Electricity,43,HARC-Gated,89,7042005.0
+Electricity,43,HARC-Gated,90,7052879.5
+Electricity,43,HARC-Gated,91,7199905.0
+Electricity,43,HARC-Gated,92,7123267.0
+Electricity,43,HARC-Gated,93,7101195.0
+Electricity,43,HARC-Gated,94,7080790.0
+Electricity,43,HARC-Gated,95,7172911.5
+Electricity,43,HARC-Gated,96,7284977.5
+Electricity,43,HARC-Full,1,1478118.875
+Electricity,43,HARC-Full,2,2080255.0
+Electricity,43,HARC-Full,3,2487426.25
+Electricity,43,HARC-Full,4,2697719.75
+Electricity,43,HARC-Full,5,2774348.75
+Electricity,43,HARC-Full,6,2867888.75
+Electricity,43,HARC-Full,7,2825270.0
+Electricity,43,HARC-Full,8,2822111.75
+Electricity,43,HARC-Full,9,2990901.75
+Electricity,43,HARC-Full,10,3095588.5
+Electricity,43,HARC-Full,11,3089881.5
+Electricity,43,HARC-Full,12,3195749.5
+Electricity,43,HARC-Full,13,3318961.75
+Electricity,43,HARC-Full,14,3350981.25
+Electricity,43,HARC-Full,15,3395475.25
+Electricity,43,HARC-Full,16,3395491.25
+Electricity,43,HARC-Full,17,3530887.75
+Electricity,43,HARC-Full,18,3397072.25
+Electricity,43,HARC-Full,19,3423855.0
+Electricity,43,HARC-Full,20,3725979.0
+Electricity,43,HARC-Full,21,3521401.25
+Electricity,43,HARC-Full,22,3285586.25
+Electricity,43,HARC-Full,23,3478068.25
+Electricity,43,HARC-Full,24,3442472.5
+Electricity,43,HARC-Full,25,3681407.25
+Electricity,43,HARC-Full,26,4046288.5
+Electricity,43,HARC-Full,27,4461676.0
+Electricity,43,HARC-Full,28,4681084.5
+Electricity,43,HARC-Full,29,4635560.0
+Electricity,43,HARC-Full,30,4764173.5
+Electricity,43,HARC-Full,31,4669927.0
+Electricity,43,HARC-Full,32,4606856.5
+Electricity,43,HARC-Full,33,4734150.0
+Electricity,43,HARC-Full,34,4872683.0
+Electricity,43,HARC-Full,35,4880649.5
+Electricity,43,HARC-Full,36,4890169.5
+Electricity,43,HARC-Full,37,4979757.0
+Electricity,43,HARC-Full,38,4982490.0
+Electricity,43,HARC-Full,39,5042020.5
+Electricity,43,HARC-Full,40,4943676.5
+Electricity,43,HARC-Full,41,4978224.5
+Electricity,43,HARC-Full,42,4989507.5
+Electricity,43,HARC-Full,43,5116723.5
+Electricity,43,HARC-Full,44,5230002.5
+Electricity,43,HARC-Full,45,5073366.5
+Electricity,43,HARC-Full,46,4921579.5
+Electricity,43,HARC-Full,47,5035158.0
+Electricity,43,HARC-Full,48,5065233.5
+Electricity,43,HARC-Full,49,5266388.0
+Electricity,43,HARC-Full,50,5502076.5
+Electricity,43,HARC-Full,51,5740986.5
+Electricity,43,HARC-Full,52,5901743.0
+Electricity,43,HARC-Full,53,5917785.5
+Electricity,43,HARC-Full,54,6031539.0
+Electricity,43,HARC-Full,55,6064787.5
+Electricity,43,HARC-Full,56,5997346.5
+Electricity,43,HARC-Full,57,6104600.0
+Electricity,43,HARC-Full,58,6232110.5
+Electricity,43,HARC-Full,59,6213273.5
+Electricity,43,HARC-Full,60,6272409.0
+Electricity,43,HARC-Full,61,6201267.0
+Electricity,43,HARC-Full,62,6288794.0
+Electricity,43,HARC-Full,63,6267535.0
+Electricity,43,HARC-Full,64,6170925.5
+Electricity,43,HARC-Full,65,6220823.0
+Electricity,43,HARC-Full,66,6252193.0
+Electricity,43,HARC-Full,67,6316895.5
+Electricity,43,HARC-Full,68,6282607.0
+Electricity,43,HARC-Full,69,6272901.5
+Electricity,43,HARC-Full,70,6177225.0
+Electricity,43,HARC-Full,71,6220404.5
+Electricity,43,HARC-Full,72,6388479.0
+Electricity,43,HARC-Full,73,6528496.0
+Electricity,43,HARC-Full,74,6782236.5
+Electricity,43,HARC-Full,75,6949383.0
+Electricity,43,HARC-Full,76,7110643.5
+Electricity,43,HARC-Full,77,7069987.5
+Electricity,43,HARC-Full,78,7178880.0
+Electricity,43,HARC-Full,79,7167399.0
+Electricity,43,HARC-Full,80,7117098.5
+Electricity,43,HARC-Full,81,7181358.5
+Electricity,43,HARC-Full,82,7291609.5
+Electricity,43,HARC-Full,83,7291989.5
+Electricity,43,HARC-Full,84,7390707.0
+Electricity,43,HARC-Full,85,7401803.0
+Electricity,43,HARC-Full,86,7549464.5
+Electricity,43,HARC-Full,87,7526177.0
+Electricity,43,HARC-Full,88,7498816.0
+Electricity,43,HARC-Full,89,7450447.0
+Electricity,43,HARC-Full,90,7426447.0
+Electricity,43,HARC-Full,91,7511952.0
+Electricity,43,HARC-Full,92,7520733.0
+Electricity,43,HARC-Full,93,7432265.5
+Electricity,43,HARC-Full,94,7386857.0
+Electricity,43,HARC-Full,95,7452607.0
+Electricity,43,HARC-Full,96,7585683.5
+Electricity,43,Static Horizon Weighting,1,1413036.125
+Electricity,43,Static Horizon Weighting,2,1888078.875
+Electricity,43,Static Horizon Weighting,3,2165140.25
+Electricity,43,Static Horizon Weighting,4,2454507.75
+Electricity,43,Static Horizon Weighting,5,2511871.5
+Electricity,43,Static Horizon Weighting,6,2682345.25
+Electricity,43,Static Horizon Weighting,7,2774047.0
+Electricity,43,Static Horizon Weighting,8,2842755.0
+Electricity,43,Static Horizon Weighting,9,2946668.25
+Electricity,43,Static Horizon Weighting,10,3072327.0
+Electricity,43,Static Horizon Weighting,11,3130066.0
+Electricity,43,Static Horizon Weighting,12,3053634.75
+Electricity,43,Static Horizon Weighting,13,3056241.5
+Electricity,43,Static Horizon Weighting,14,2977506.0
+Electricity,43,Static Horizon Weighting,15,3084715.25
+Electricity,43,Static Horizon Weighting,16,3107746.25
+Electricity,43,Static Horizon Weighting,17,3189007.0
+Electricity,43,Static Horizon Weighting,18,3246375.0
+Electricity,43,Static Horizon Weighting,19,3336716.5
+Electricity,43,Static Horizon Weighting,20,3454683.75
+Electricity,43,Static Horizon Weighting,21,3422064.0
+Electricity,43,Static Horizon Weighting,22,3345781.25
+Electricity,43,Static Horizon Weighting,23,3472703.75
+Electricity,43,Static Horizon Weighting,24,3539241.25
+Electricity,43,Static Horizon Weighting,25,3867054.5
+Electricity,43,Static Horizon Weighting,26,4109002.25
+Electricity,43,Static Horizon Weighting,27,4320994.5
+Electricity,43,Static Horizon Weighting,28,4491387.0
+Electricity,43,Static Horizon Weighting,29,4558422.5
+Electricity,43,Static Horizon Weighting,30,4674670.5
+Electricity,43,Static Horizon Weighting,31,4761548.5
+Electricity,43,Static Horizon Weighting,32,4842783.5
+Electricity,43,Static Horizon Weighting,33,4946717.5
+Electricity,43,Static Horizon Weighting,34,5013934.5
+Electricity,43,Static Horizon Weighting,35,4957377.5
+Electricity,43,Static Horizon Weighting,36,4934712.5
+Electricity,43,Static Horizon Weighting,37,4944603.0
+Electricity,43,Static Horizon Weighting,38,4890502.5
+Electricity,43,Static Horizon Weighting,39,4909608.5
+Electricity,43,Static Horizon Weighting,40,4924839.0
+Electricity,43,Static Horizon Weighting,41,5014303.0
+Electricity,43,Static Horizon Weighting,42,5037374.5
+Electricity,43,Static Horizon Weighting,43,5195370.5
+Electricity,43,Static Horizon Weighting,44,5255935.5
+Electricity,43,Static Horizon Weighting,45,5176259.0
+Electricity,43,Static Horizon Weighting,46,5197237.5
+Electricity,43,Static Horizon Weighting,47,5249193.5
+Electricity,43,Static Horizon Weighting,48,5282913.5
+Electricity,43,Static Horizon Weighting,49,5393559.5
+Electricity,43,Static Horizon Weighting,50,5519354.5
+Electricity,43,Static Horizon Weighting,51,5619311.0
+Electricity,43,Static Horizon Weighting,52,5822230.5
+Electricity,43,Static Horizon Weighting,53,5887664.0
+Electricity,43,Static Horizon Weighting,54,5929927.0
+Electricity,43,Static Horizon Weighting,55,5993594.5
+Electricity,43,Static Horizon Weighting,56,5996998.0
+Electricity,43,Static Horizon Weighting,57,6040200.5
+Electricity,43,Static Horizon Weighting,58,6100540.5
+Electricity,43,Static Horizon Weighting,59,6105906.5
+Electricity,43,Static Horizon Weighting,60,6077138.0
+Electricity,43,Static Horizon Weighting,61,5966576.0
+Electricity,43,Static Horizon Weighting,62,5982155.0
+Electricity,43,Static Horizon Weighting,63,6033585.0
+Electricity,43,Static Horizon Weighting,64,6067027.5
+Electricity,43,Static Horizon Weighting,65,6092305.0
+Electricity,43,Static Horizon Weighting,66,6084034.0
+Electricity,43,Static Horizon Weighting,67,6173638.5
+Electricity,43,Static Horizon Weighting,68,6184819.0
+Electricity,43,Static Horizon Weighting,69,6251864.0
+Electricity,43,Static Horizon Weighting,70,6232777.5
+Electricity,43,Static Horizon Weighting,71,6262829.0
+Electricity,43,Static Horizon Weighting,72,6289488.0
+Electricity,43,Static Horizon Weighting,73,6425821.0
+Electricity,43,Static Horizon Weighting,74,6611267.5
+Electricity,43,Static Horizon Weighting,75,6680111.5
+Electricity,43,Static Horizon Weighting,76,6832072.0
+Electricity,43,Static Horizon Weighting,77,6840898.0
+Electricity,43,Static Horizon Weighting,78,6923086.5
+Electricity,43,Static Horizon Weighting,79,6943407.0
+Electricity,43,Static Horizon Weighting,80,7016487.0
+Electricity,43,Static Horizon Weighting,81,7006989.0
+Electricity,43,Static Horizon Weighting,82,7044707.0
+Electricity,43,Static Horizon Weighting,83,7055117.0
+Electricity,43,Static Horizon Weighting,84,7006708.5
+Electricity,43,Static Horizon Weighting,85,7054477.0
+Electricity,43,Static Horizon Weighting,86,7057657.0
+Electricity,43,Static Horizon Weighting,87,7102076.5
+Electricity,43,Static Horizon Weighting,88,7089132.0
+Electricity,43,Static Horizon Weighting,89,7095892.0
+Electricity,43,Static Horizon Weighting,90,7056243.5
+Electricity,43,Static Horizon Weighting,91,7177859.0
+Electricity,43,Static Horizon Weighting,92,7172025.5
+Electricity,43,Static Horizon Weighting,93,7155244.5
+Electricity,43,Static Horizon Weighting,94,7154651.5
+Electricity,43,Static Horizon Weighting,95,7175847.5
+Electricity,43,Static Horizon Weighting,96,7243141.5
+Electricity,43,Delayed Horizon Weighting,1,1380037.375
+Electricity,43,Delayed Horizon Weighting,2,1865059.25
+Electricity,43,Delayed Horizon Weighting,3,2144872.5
+Electricity,43,Delayed Horizon Weighting,4,2429952.0
+Electricity,43,Delayed Horizon Weighting,5,2497435.25
+Electricity,43,Delayed Horizon Weighting,6,2666431.0
+Electricity,43,Delayed Horizon Weighting,7,2765955.0
+Electricity,43,Delayed Horizon Weighting,8,2837340.0
+Electricity,43,Delayed Horizon Weighting,9,2935598.75
+Electricity,43,Delayed Horizon Weighting,10,3067316.5
+Electricity,43,Delayed Horizon Weighting,11,3112611.5
+Electricity,43,Delayed Horizon Weighting,12,3058292.75
+Electricity,43,Delayed Horizon Weighting,13,3063448.5
+Electricity,43,Delayed Horizon Weighting,14,3000087.25
+Electricity,43,Delayed Horizon Weighting,15,3090231.75
+Electricity,43,Delayed Horizon Weighting,16,3099540.25
+Electricity,43,Delayed Horizon Weighting,17,3173858.0
+Electricity,43,Delayed Horizon Weighting,18,3221469.5
+Electricity,43,Delayed Horizon Weighting,19,3299262.5
+Electricity,43,Delayed Horizon Weighting,20,3415038.0
+Electricity,43,Delayed Horizon Weighting,21,3388949.75
+Electricity,43,Delayed Horizon Weighting,22,3326012.0
+Electricity,43,Delayed Horizon Weighting,23,3435278.75
+Electricity,43,Delayed Horizon Weighting,24,3505926.25
+Electricity,43,Delayed Horizon Weighting,25,3859460.25
+Electricity,43,Delayed Horizon Weighting,26,4129008.0
+Electricity,43,Delayed Horizon Weighting,27,4331126.0
+Electricity,43,Delayed Horizon Weighting,28,4511419.0
+Electricity,43,Delayed Horizon Weighting,29,4586936.5
+Electricity,43,Delayed Horizon Weighting,30,4705449.0
+Electricity,43,Delayed Horizon Weighting,31,4793318.0
+Electricity,43,Delayed Horizon Weighting,32,4886472.5
+Electricity,43,Delayed Horizon Weighting,33,4987854.5
+Electricity,43,Delayed Horizon Weighting,34,5058719.5
+Electricity,43,Delayed Horizon Weighting,35,5001293.5
+Electricity,43,Delayed Horizon Weighting,36,4979958.5
+Electricity,43,Delayed Horizon Weighting,37,4989749.5
+Electricity,43,Delayed Horizon Weighting,38,4945723.0
+Electricity,43,Delayed Horizon Weighting,39,4954911.0
+Electricity,43,Delayed Horizon Weighting,40,4956564.0
+Electricity,43,Delayed Horizon Weighting,41,5031326.5
+Electricity,43,Delayed Horizon Weighting,42,5049025.0
+Electricity,43,Delayed Horizon Weighting,43,5188875.5
+Electricity,43,Delayed Horizon Weighting,44,5240079.0
+Electricity,43,Delayed Horizon Weighting,45,5176170.5
+Electricity,43,Delayed Horizon Weighting,46,5203628.5
+Electricity,43,Delayed Horizon Weighting,47,5241406.0
+Electricity,43,Delayed Horizon Weighting,48,5277106.0
+Electricity,43,Delayed Horizon Weighting,49,5403426.0
+Electricity,43,Delayed Horizon Weighting,50,5543765.5
+Electricity,43,Delayed Horizon Weighting,51,5641752.0
+Electricity,43,Delayed Horizon Weighting,52,5836013.0
+Electricity,43,Delayed Horizon Weighting,53,5902571.5
+Electricity,43,Delayed Horizon Weighting,54,5943606.5
+Electricity,43,Delayed Horizon Weighting,55,6009365.5
+Electricity,43,Delayed Horizon Weighting,56,6013127.0
+Electricity,43,Delayed Horizon Weighting,57,6060776.0
+Electricity,43,Delayed Horizon Weighting,58,6119004.0
+Electricity,43,Delayed Horizon Weighting,59,6113992.5
+Electricity,43,Delayed Horizon Weighting,60,6092583.0
+Electricity,43,Delayed Horizon Weighting,61,5994279.5
+Electricity,43,Delayed Horizon Weighting,62,6013649.5
+Electricity,43,Delayed Horizon Weighting,63,6049842.0
+Electricity,43,Delayed Horizon Weighting,64,6069862.0
+Electricity,43,Delayed Horizon Weighting,65,6098204.5
+Electricity,43,Delayed Horizon Weighting,66,6082111.0
+Electricity,43,Delayed Horizon Weighting,67,6164171.5
+Electricity,43,Delayed Horizon Weighting,68,6179492.0
+Electricity,43,Delayed Horizon Weighting,69,6255478.5
+Electricity,43,Delayed Horizon Weighting,70,6238970.0
+Electricity,43,Delayed Horizon Weighting,71,6263883.0
+Electricity,43,Delayed Horizon Weighting,72,6286485.5
+Electricity,43,Delayed Horizon Weighting,73,6419327.5
+Electricity,43,Delayed Horizon Weighting,74,6607136.0
+Electricity,43,Delayed Horizon Weighting,75,6679632.0
+Electricity,43,Delayed Horizon Weighting,76,6826723.5
+Electricity,43,Delayed Horizon Weighting,77,6839338.5
+Electricity,43,Delayed Horizon Weighting,78,6910158.0
+Electricity,43,Delayed Horizon Weighting,79,6931791.5
+Electricity,43,Delayed Horizon Weighting,80,6999221.0
+Electricity,43,Delayed Horizon Weighting,81,6996612.5
+Electricity,43,Delayed Horizon Weighting,82,7030534.5
+Electricity,43,Delayed Horizon Weighting,83,7041307.5
+Electricity,43,Delayed Horizon Weighting,84,6996354.5
+Electricity,43,Delayed Horizon Weighting,85,7047565.5
+Electricity,43,Delayed Horizon Weighting,86,7046971.0
+Electricity,43,Delayed Horizon Weighting,87,7086702.5
+Electricity,43,Delayed Horizon Weighting,88,7068751.0
+Electricity,43,Delayed Horizon Weighting,89,7075681.0
+Electricity,43,Delayed Horizon Weighting,90,7031075.5
+Electricity,43,Delayed Horizon Weighting,91,7137844.0
+Electricity,43,Delayed Horizon Weighting,92,7140635.0
+Electricity,43,Delayed Horizon Weighting,93,7127640.5
+Electricity,43,Delayed Horizon Weighting,94,7139266.0
+Electricity,43,Delayed Horizon Weighting,95,7152490.0
+Electricity,43,Delayed Horizon Weighting,96,7210821.5
+Electricity,43,Delayed Global Weighting,1,1401567.0
+Electricity,43,Delayed Global Weighting,2,1882426.25
+Electricity,43,Delayed Global Weighting,3,2162297.75
+Electricity,43,Delayed Global Weighting,4,2448230.0
+Electricity,43,Delayed Global Weighting,5,2508204.25
+Electricity,43,Delayed Global Weighting,6,2672982.25
+Electricity,43,Delayed Global Weighting,7,2764024.25
+Electricity,43,Delayed Global Weighting,8,2832773.0
+Electricity,43,Delayed Global Weighting,9,2935967.25
+Electricity,43,Delayed Global Weighting,10,3062827.5
+Electricity,43,Delayed Global Weighting,11,3115129.5
+Electricity,43,Delayed Global Weighting,12,3047641.0
+Electricity,43,Delayed Global Weighting,13,3050663.0
+Electricity,43,Delayed Global Weighting,14,2979705.5
+Electricity,43,Delayed Global Weighting,15,3077751.0
+Electricity,43,Delayed Global Weighting,16,3094820.5
+Electricity,43,Delayed Global Weighting,17,3175401.25
+Electricity,43,Delayed Global Weighting,18,3230446.25
+Electricity,43,Delayed Global Weighting,19,3313264.0
+Electricity,43,Delayed Global Weighting,20,3427533.75
+Electricity,43,Delayed Global Weighting,21,3398981.25
+Electricity,43,Delayed Global Weighting,22,3329075.25
+Electricity,43,Delayed Global Weighting,23,3449869.5
+Electricity,43,Delayed Global Weighting,24,3519690.25
+Electricity,43,Delayed Global Weighting,25,3834065.0
+Electricity,43,Delayed Global Weighting,26,4110519.0
+Electricity,43,Delayed Global Weighting,27,4305323.0
+Electricity,43,Delayed Global Weighting,28,4482217.0
+Electricity,43,Delayed Global Weighting,29,4547037.0
+Electricity,43,Delayed Global Weighting,30,4653917.0
+Electricity,43,Delayed Global Weighting,31,4736795.5
+Electricity,43,Delayed Global Weighting,32,4829475.0
+Electricity,43,Delayed Global Weighting,33,4933769.5
+Electricity,43,Delayed Global Weighting,34,5009003.5
+Electricity,43,Delayed Global Weighting,35,4958322.0
+Electricity,43,Delayed Global Weighting,36,4937094.5
+Electricity,43,Delayed Global Weighting,37,4949187.5
+Electricity,43,Delayed Global Weighting,38,4903879.5
+Electricity,43,Delayed Global Weighting,39,4913601.0
+Electricity,43,Delayed Global Weighting,40,4913164.0
+Electricity,43,Delayed Global Weighting,41,4986962.5
+Electricity,43,Delayed Global Weighting,42,5009169.0
+Electricity,43,Delayed Global Weighting,43,5144797.0
+Electricity,43,Delayed Global Weighting,44,5191056.5
+Electricity,43,Delayed Global Weighting,45,5128981.0
+Electricity,43,Delayed Global Weighting,46,5156949.5
+Electricity,43,Delayed Global Weighting,47,5198887.5
+Electricity,43,Delayed Global Weighting,48,5228258.5
+Electricity,43,Delayed Global Weighting,49,5376025.5
+Electricity,43,Delayed Global Weighting,50,5522193.5
+Electricity,43,Delayed Global Weighting,51,5615625.0
+Electricity,43,Delayed Global Weighting,52,5798899.0
+Electricity,43,Delayed Global Weighting,53,5863239.5
+Electricity,43,Delayed Global Weighting,54,5903503.0
+Electricity,43,Delayed Global Weighting,55,5971998.5
+Electricity,43,Delayed Global Weighting,56,5975330.0
+Electricity,43,Delayed Global Weighting,57,6031245.0
+Electricity,43,Delayed Global Weighting,58,6091019.0
+Electricity,43,Delayed Global Weighting,59,6088381.5
+Electricity,43,Delayed Global Weighting,60,6072972.0
+Electricity,43,Delayed Global Weighting,61,5976236.0
+Electricity,43,Delayed Global Weighting,62,5997889.0
+Electricity,43,Delayed Global Weighting,63,6032281.0
+Electricity,43,Delayed Global Weighting,64,6051670.0
+Electricity,43,Delayed Global Weighting,65,6075184.0
+Electricity,43,Delayed Global Weighting,66,6064262.0
+Electricity,43,Delayed Global Weighting,67,6142239.0
+Electricity,43,Delayed Global Weighting,68,6153931.0
+Electricity,43,Delayed Global Weighting,69,6227535.0
+Electricity,43,Delayed Global Weighting,70,6212278.5
+Electricity,43,Delayed Global Weighting,71,6243502.0
+Electricity,43,Delayed Global Weighting,72,6265493.0
+Electricity,43,Delayed Global Weighting,73,6403146.0
+Electricity,43,Delayed Global Weighting,74,6589311.5
+Electricity,43,Delayed Global Weighting,75,6661123.5
+Electricity,43,Delayed Global Weighting,76,6807083.5
+Electricity,43,Delayed Global Weighting,77,6815613.5
+Electricity,43,Delayed Global Weighting,78,6890355.0
+Electricity,43,Delayed Global Weighting,79,6908125.5
+Electricity,43,Delayed Global Weighting,80,6980543.0
+Electricity,43,Delayed Global Weighting,81,6974620.0
+Electricity,43,Delayed Global Weighting,82,7010303.5
+Electricity,43,Delayed Global Weighting,83,7021079.0
+Electricity,43,Delayed Global Weighting,84,6974754.5
+Electricity,43,Delayed Global Weighting,85,7025423.0
+Electricity,43,Delayed Global Weighting,86,7029244.0
+Electricity,43,Delayed Global Weighting,87,7070623.0
+Electricity,43,Delayed Global Weighting,88,7056376.5
+Electricity,43,Delayed Global Weighting,89,7061607.5
+Electricity,43,Delayed Global Weighting,90,7019025.0
+Electricity,43,Delayed Global Weighting,91,7135307.0
+Electricity,43,Delayed Global Weighting,92,7133810.0
+Electricity,43,Delayed Global Weighting,93,7119988.5
+Electricity,43,Delayed Global Weighting,94,7123177.5
+Electricity,43,Delayed Global Weighting,95,7141284.0
+Electricity,43,Delayed Global Weighting,96,7201237.5

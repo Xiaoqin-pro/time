@@ -2,5 +2,7 @@ numpy
 pandas
 matplotlib
 scipy
+scikit-learn
 statsmodels
+tabulate
 torch

@@ -106,3 +106,37 @@ python -m experiments.forecasting.analyze_six_experts
 
 It writes mean/std rankings, horizon/variable oracle analysis, model-correlation
 plots, and a readable report under `results/forecasting/six_expert_analysis/`.
+
+## HARC-Horizon and horizon-partition search
+
+`src/forecasting_framework/harc.py` implements HARC-Horizon and the delayed
+feedback bank.  HARC uses validation windows for calibration and evaluates the
+official test split once.  Raw prediction caches are excluded from Git because
+they are several gigabytes; regenerate them from the saved checkpoints with
+the two scripts under `scripts/` before running an evaluation.
+
+Run the independent HARC evaluation with:
+
+```powershell
+python -m experiments.forecasting.run_harc_test --datasets ETTh1 ETTh2 ETTm1 ETTm2 Weather
+```
+
+The current five-dataset horizon-partition study is in
+`results/forecasting/harc_partition/`.  It searches feedback partitions using
+validation NMSE and CVaR only, then applies the selected policy to test:
+
+```powershell
+python -m experiments.forecasting.run_harc_partition `
+  --datasets ETTh1 ETTh2 ETTm1 ETTm2 Weather --seeds 42 43 44
+python -m experiments.forecasting.summarize_harc_partition
+```
+
+`OHEC` and the overlap-aware HAC experiment are available under
+`src/forecasting_framework/ohec.py` and
+`experiments/forecasting/run_ohec.py`.  The current experiments did not support
+HAC as a main method; the negative-result summary is retained under
+`results/forecasting/ohec/`.
+
+The route decision and next HARC-HPS proposal are documented in
+`implement-stage/harc_v1/ROUTE_DECISION_2026-12-09.md` and
+`refine-logs/FINAL_PROPOSAL.md`.

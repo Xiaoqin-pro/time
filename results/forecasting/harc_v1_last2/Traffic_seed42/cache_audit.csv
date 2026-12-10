@@ -1,0 +1,3 @@
+split,dataset,seed,models,windows,horizon,variables,aligned,errors
+validation,Traffic,42,"['DLinear', 'PatchTST', 'SegRNN', 'TCN', 'TimeMixer', 'iTransformer']",1661,96,862,True,
+test,Traffic,42,"['DLinear', 'PatchTST', 'SegRNN', 'TCN', 'TimeMixer', 'iTransformer']",3413,96,862,True,

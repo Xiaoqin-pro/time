@@ -1,0 +1,79 @@
+dataset,seed,method,base_model,expert_calls,runtime_seconds
+Electricity,42,Best Single,iTransformer,1,0.10446639603469521
+Electricity,42,Equal Average,iTransformer,6,1.2141858820104972
+Electricity,42,Static Stacking,iTransformer,6,1.9192986650159582
+Electricity,42,Online Error Weighting,iTransformer,6,3.003419333952479
+Electricity,42,Static Residual Calibration,iTransformer,6,2.9510117929894477
+Electricity,42,Static Horizon Calibration,iTransformer,6,4.2762681120075285
+Electricity,42,HARC-Base,iTransformer,6,2.3316922100493684
+Electricity,42,HARC-Horizon,iTransformer,6,10.149706763913855
+Electricity,42,HARC-Gated,iTransformer,6,4.903487927978858
+Electricity,42,HARC-Full,iTransformer,6,11.320766117074527
+Electricity,42,Static Horizon Weighting,iTransformer,6,1.9163194259162992
+Electricity,42,Delayed Horizon Weighting,iTransformer,6,4.896691187052056
+Electricity,42,Delayed Global Weighting,iTransformer,6,4.044413255061954
+Electricity,43,Best Single,iTransformer,1,0.09863849903922528
+Electricity,43,Equal Average,iTransformer,6,1.1100579329067841
+Electricity,43,Static Stacking,iTransformer,6,1.7130585120758042
+Electricity,43,Online Error Weighting,iTransformer,6,2.6461700520012528
+Electricity,43,Static Residual Calibration,iTransformer,6,2.7140296020079404
+Electricity,43,Static Horizon Calibration,iTransformer,6,3.958036828087643
+Electricity,43,HARC-Base,iTransformer,6,2.0848720009671524
+Electricity,43,HARC-Horizon,iTransformer,6,9.25803555699531
+Electricity,43,HARC-Gated,iTransformer,6,4.803259371081367
+Electricity,43,HARC-Full,iTransformer,6,11.204050607979298
+Electricity,43,Static Horizon Weighting,iTransformer,6,1.8499384550377727
+Electricity,43,Delayed Horizon Weighting,iTransformer,6,4.835040612029843
+Electricity,43,Delayed Global Weighting,iTransformer,6,4.029479373013601
+Electricity,44,Best Single,iTransformer,1,0.09907890600152314
+Electricity,44,Equal Average,iTransformer,6,1.1141548119485378
+Electricity,44,Static Stacking,iTransformer,6,1.7263302870560437
+Electricity,44,Online Error Weighting,iTransformer,6,2.665393143077381
+Electricity,44,Static Residual Calibration,iTransformer,6,2.7509031160734594
+Electricity,44,Static Horizon Calibration,iTransformer,6,3.9901604369515553
+Electricity,44,HARC-Base,iTransformer,6,2.0993102259235457
+Electricity,44,HARC-Horizon,iTransformer,6,9.396069091046229
+Electricity,44,HARC-Gated,iTransformer,6,4.895118908025324
+Electricity,44,HARC-Full,iTransformer,6,11.328665968962014
+Electricity,44,Static Horizon Weighting,iTransformer,6,1.8700446200091392
+Electricity,44,Delayed Horizon Weighting,iTransformer,6,4.82955204101745
+Electricity,44,Delayed Global Weighting,iTransformer,6,4.062464984948747
+Traffic,42,Best Single,iTransformer,1,0.16932009800802916
+Traffic,42,Equal Average,iTransformer,6,1.9553877849830315
+Traffic,42,Static Stacking,iTransformer,6,153.3970984859625
+Traffic,42,Online Error Weighting,iTransformer,6,4.345734391943552
+Traffic,42,Static Residual Calibration,iTransformer,6,166.06070242694113
+Traffic,42,Static Horizon Calibration,iTransformer,6,5.789184880093671
+Traffic,42,HARC-Base,iTransformer,6,162.19381781399716
+Traffic,42,HARC-Horizon,iTransformer,6,13.324876459897496
+Traffic,42,HARC-Gated,iTransformer,6,7.151743059977889
+Traffic,42,HARC-Full,iTransformer,6,15.94542670599185
+Traffic,42,Static Horizon Weighting,iTransformer,6,2.7351140700047836
+Traffic,42,Delayed Horizon Weighting,iTransformer,6,5.665842168033123
+Traffic,42,Delayed Global Weighting,iTransformer,6,4.97806450095959
+Traffic,43,Best Single,iTransformer,1,0.1754589539486915
+Traffic,43,Equal Average,iTransformer,6,2.013743543997407
+Traffic,43,Static Stacking,iTransformer,6,197.31096834596246
+Traffic,43,Online Error Weighting,iTransformer,6,4.461594306048937
+Traffic,43,Static Residual Calibration,iTransformer,6,183.8330736940261
+Traffic,43,Static Horizon Calibration,iTransformer,6,5.89390844409354
+Traffic,43,HARC-Base,iTransformer,6,155.41053367208224
+Traffic,43,HARC-Horizon,iTransformer,6,13.64124116790481
+Traffic,43,HARC-Gated,iTransformer,6,7.363933859975077
+Traffic,43,HARC-Full,iTransformer,6,15.882791229058057
+Traffic,43,Static Horizon Weighting,iTransformer,6,2.6592755069723353
+Traffic,43,Delayed Horizon Weighting,iTransformer,6,5.595802675001323
+Traffic,43,Delayed Global Weighting,iTransformer,6,4.9678668439155445
+Traffic,44,Best Single,iTransformer,1,0.1648750409949571
+Traffic,44,Equal Average,iTransformer,6,1.9036069579888135
+Traffic,44,Static Stacking,iTransformer,6,130.4923256620532
+Traffic,44,Online Error Weighting,iTransformer,6,4.310450986027718
+Traffic,44,Static Residual Calibration,iTransformer,6,154.5893372159917
+Traffic,44,Static Horizon Calibration,iTransformer,6,5.925864321994595
+Traffic,44,HARC-Base,iTransformer,6,152.55954036896583
+Traffic,44,HARC-Horizon,iTransformer,6,15.011860831058584
+Traffic,44,HARC-Gated,iTransformer,6,7.518580043921247
+Traffic,44,HARC-Full,iTransformer,6,16.06537645100616
+Traffic,44,Static Horizon Weighting,iTransformer,6,2.647080895025283
+Traffic,44,Delayed Horizon Weighting,iTransformer,6,5.719709750032052
+Traffic,44,Delayed Global Weighting,iTransformer,6,5.026065484969877

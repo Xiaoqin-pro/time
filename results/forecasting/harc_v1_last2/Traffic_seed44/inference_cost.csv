@@ -1,0 +1,14 @@
+dataset,seed,method,base_model,expert_calls,runtime_seconds
+Traffic,44,Best Single,iTransformer,1,0.1648750409949571
+Traffic,44,Equal Average,iTransformer,6,1.9036069579888135
+Traffic,44,Static Stacking,iTransformer,6,130.4923256620532
+Traffic,44,Online Error Weighting,iTransformer,6,4.310450986027718
+Traffic,44,Static Residual Calibration,iTransformer,6,154.5893372159917
+Traffic,44,Static Horizon Calibration,iTransformer,6,5.925864321994595
+Traffic,44,HARC-Base,iTransformer,6,152.55954036896583
+Traffic,44,HARC-Horizon,iTransformer,6,15.011860831058584
+Traffic,44,HARC-Gated,iTransformer,6,7.518580043921247
+Traffic,44,HARC-Full,iTransformer,6,16.06537645100616
+Traffic,44,Static Horizon Weighting,iTransformer,6,2.647080895025283
+Traffic,44,Delayed Horizon Weighting,iTransformer,6,5.719709750032052
+Traffic,44,Delayed Global Weighting,iTransformer,6,5.026065484969877

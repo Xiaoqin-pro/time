@@ -1,0 +1,14 @@
+dataset,seed,method,base_model,expert_calls,runtime_seconds
+Electricity,44,Best Single,iTransformer,1,0.09907890600152314
+Electricity,44,Equal Average,iTransformer,6,1.1141548119485378
+Electricity,44,Static Stacking,iTransformer,6,1.7263302870560437
+Electricity,44,Online Error Weighting,iTransformer,6,2.665393143077381
+Electricity,44,Static Residual Calibration,iTransformer,6,2.7509031160734594
+Electricity,44,Static Horizon Calibration,iTransformer,6,3.9901604369515553
+Electricity,44,HARC-Base,iTransformer,6,2.0993102259235457
+Electricity,44,HARC-Horizon,iTransformer,6,9.396069091046229
+Electricity,44,HARC-Gated,iTransformer,6,4.895118908025324
+Electricity,44,HARC-Full,iTransformer,6,11.328665968962014
+Electricity,44,Static Horizon Weighting,iTransformer,6,1.8700446200091392
+Electricity,44,Delayed Horizon Weighting,iTransformer,6,4.82955204101745
+Electricity,44,Delayed Global Weighting,iTransformer,6,4.062464984948747

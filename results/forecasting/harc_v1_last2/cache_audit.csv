@@ -1,0 +1,13 @@
+split,dataset,seed,models,windows,horizon,variables,aligned,errors
+validation,Electricity,42,"['DLinear', 'PatchTST', 'SegRNN', 'TCN', 'TimeMixer', 'iTransformer']",2537,96,321,True,
+test,Electricity,42,"['DLinear', 'PatchTST', 'SegRNN', 'TCN', 'TimeMixer', 'iTransformer']",5165,96,321,True,
+validation,Electricity,43,"['DLinear', 'PatchTST', 'SegRNN', 'TCN', 'TimeMixer', 'iTransformer']",2537,96,321,True,
+test,Electricity,43,"['DLinear', 'PatchTST', 'SegRNN', 'TCN', 'TimeMixer', 'iTransformer']",5165,96,321,True,
+validation,Electricity,44,"['DLinear', 'PatchTST', 'SegRNN', 'TCN', 'TimeMixer', 'iTransformer']",2537,96,321,True,
+test,Electricity,44,"['DLinear', 'PatchTST', 'SegRNN', 'TCN', 'TimeMixer', 'iTransformer']",5165,96,321,True,
+validation,Traffic,42,"['DLinear', 'PatchTST', 'SegRNN', 'TCN', 'TimeMixer', 'iTransformer']",1661,96,862,True,
+test,Traffic,42,"['DLinear', 'PatchTST', 'SegRNN', 'TCN', 'TimeMixer', 'iTransformer']",3413,96,862,True,
+validation,Traffic,43,"['DLinear', 'PatchTST', 'SegRNN', 'TCN', 'TimeMixer', 'iTransformer']",1661,96,862,True,
+test,Traffic,43,"['DLinear', 'PatchTST', 'SegRNN', 'TCN', 'TimeMixer', 'iTransformer']",3413,96,862,True,
+validation,Traffic,44,"['DLinear', 'PatchTST', 'SegRNN', 'TCN', 'TimeMixer', 'iTransformer']",1661,96,862,True,
+test,Traffic,44,"['DLinear', 'PatchTST', 'SegRNN', 'TCN', 'TimeMixer', 'iTransformer']",3413,96,862,True,

@@ -1,0 +1,20 @@
+{
+  "calibration": "all validation windows",
+  "evaluation": "official test split",
+  "feedback": "delayed horizon-group feedback within test",
+  "datasets": [
+    "Electricity"
+  ],
+  "seeds": [
+    43
+  ],
+  "models": [
+    "DLinear",
+    "PatchTST",
+    "TCN",
+    "iTransformer",
+    "TimeMixer",
+    "SegRNN"
+  ],
+  "elapsed_seconds": 142.40797924995422
+}

@@ -1,0 +1,169 @@
+dataset,seed,method,base_model,expert_calls,runtime_seconds
+ETTh1,42,Best Single,DLinear,1,0.0006679603829979897
+ETTh1,42,Equal Average,DLinear,6,0.10005738120526075
+ETTh1,42,Static Stacking,DLinear,6,1.0017334651201963
+ETTh1,42,Online Error Weighting,DLinear,6,1.2398353265598416
+ETTh1,42,Static Residual Calibration,DLinear,6,1.2706530718132854
+ETTh1,42,HARC-Base,DLinear,6,0.6901164995506406
+ETTh1,42,HARC-Horizon,DLinear,6,8.391795641742647
+ETTh1,42,HARC-Full,DLinear,6,11.403733254410326
+ETTh1,43,Best Single,DLinear,1,0.08082181122153997
+ETTh1,43,Equal Average,DLinear,6,0.014436829835176468
+ETTh1,43,Static Stacking,DLinear,6,1.1961383614689112
+ETTh1,43,Online Error Weighting,DLinear,6,1.9936325112357736
+ETTh1,43,Static Residual Calibration,DLinear,6,2.0965807223692536
+ETTh1,43,HARC-Base,DLinear,6,0.8139154063537717
+ETTh1,43,HARC-Horizon,DLinear,6,13.398996532894671
+ETTh1,43,HARC-Full,DLinear,6,16.69478201493621
+ETTh1,44,Best Single,DLinear,1,0.000666419044137001
+ETTh1,44,Equal Average,DLinear,6,0.09461937472224236
+ETTh1,44,Static Stacking,DLinear,6,0.9072988964617252
+ETTh1,44,Online Error Weighting,DLinear,6,1.4860841017216444
+ETTh1,44,Static Residual Calibration,DLinear,6,1.5148959113284945
+ETTh1,44,HARC-Base,DLinear,6,0.6900040544569492
+ETTh1,44,HARC-Horizon,DLinear,6,10.513101222924888
+ETTh1,44,HARC-Full,DLinear,6,12.88384388294071
+ETTh2,42,Best Single,DLinear,1,0.0006305696442723274
+ETTh2,42,Equal Average,DLinear,6,0.013505241833627224
+ETTh2,42,Static Stacking,DLinear,6,0.9748193211853504
+ETTh2,42,Online Error Weighting,DLinear,6,1.6011387454345822
+ETTh2,42,Static Residual Calibration,DLinear,6,1.70460847299546
+ETTh2,42,HARC-Base,DLinear,6,0.7085861200466752
+ETTh2,42,HARC-Horizon,DLinear,6,11.196012501604855
+ETTh2,42,HARC-Full,DLinear,6,13.808015896007419
+ETTh2,43,Best Single,DLinear,1,0.0008216975256800652
+ETTh2,43,Equal Average,DLinear,6,0.09822777565568686
+ETTh2,43,Static Stacking,DLinear,6,1.5975141860544682
+ETTh2,43,Online Error Weighting,DLinear,6,2.7171640237793326
+ETTh2,43,Static Residual Calibration,DLinear,6,2.6972976718097925
+ETTh2,43,HARC-Base,DLinear,6,1.192065516486764
+ETTh2,43,HARC-Horizon,DLinear,6,15.597413168288767
+ETTh2,43,HARC-Full,DLinear,6,14.403115577064455
+ETTh2,44,Best Single,DLinear,1,0.0005807541310787201
+ETTh2,44,Equal Average,DLinear,6,0.09977284539490938
+ETTh2,44,Static Stacking,DLinear,6,1.105686204507947
+ETTh2,44,Online Error Weighting,DLinear,6,1.7030157828703523
+ETTh2,44,Static Residual Calibration,DLinear,6,1.7906509041786194
+ETTh2,44,HARC-Base,DLinear,6,0.6110436636954546
+ETTh2,44,HARC-Horizon,DLinear,6,10.996352021582425
+ETTh2,44,HARC-Full,DLinear,6,14.008046622388065
+Weather,42,Best Single,TCN,1,0.011686613783240318
+Weather,42,Equal Average,TCN,6,0.6999464835971594
+Weather,42,Static Stacking,TCN,6,3.9840270588174462
+Weather,42,Online Error Weighting,TCN,6,6.309656322002411
+Weather,42,Static Residual Calibration,TCN,6,6.698167429305613
+Weather,42,HARC-Base,TCN,6,3.0027196034789085
+Weather,42,HARC-Horizon,TCN,6,39.29735131189227
+Weather,42,HARC-Full,TCN,6,48.606630029156804
+Weather,43,Best Single,TCN,1,0.0838193790987134
+Weather,43,Equal Average,TCN,6,0.8051369544118643
+Weather,43,Static Stacking,TCN,6,2.6979432431980968
+Weather,43,Online Error Weighting,TCN,6,4.600980813615024
+Weather,43,Static Residual Calibration,TCN,6,4.796826805919409
+Weather,43,HARC-Base,TCN,6,2.4047820046544075
+Weather,43,HARC-Horizon,TCN,6,27.50841912534088
+Weather,43,HARC-Full,TCN,6,28.70352914556861
+Weather,44,Best Single,TCN,1,0.003505481407046318
+Weather,44,Equal Average,TCN,6,0.502270876429975
+Weather,44,Static Stacking,TCN,6,2.3970512794330716
+Weather,44,Online Error Weighting,TCN,6,3.8082886850461364
+Weather,44,Static Residual Calibration,TCN,6,4.089729041792452
+Weather,44,HARC-Base,TCN,6,1.8129687877371907
+Weather,44,HARC-Horizon,TCN,6,24.782534174621105
+Weather,44,HARC-Full,TCN,6,31.414159487001598
+ETTm1,42,Best Single,DLinear,1,0.003344280645251274
+ETTm1,42,Equal Average,DLinear,6,0.49204377830028534
+ETTm1,42,Static Stacking,DLinear,6,7.0996899008750916
+ETTm1,42,Online Error Weighting,DLinear,6,13.80120248068124
+ETTm1,42,Static Residual Calibration,DLinear,6,11.405349925160408
+ETTm1,42,HARC-Base,DLinear,6,5.001838760450482
+ETTm1,42,HARC-Horizon,DLinear,6,89.89287750888616
+ETTm1,42,HARC-Full,DLinear,6,104.19715761672705
+ETTm1,43,Best Single,iTransformer,1,0.0846039429306984
+ETTm1,43,Equal Average,iTransformer,6,0.5034696152433753
+ETTm1,43,Static Stacking,iTransformer,6,5.901337634772062
+ETTm1,43,Online Error Weighting,iTransformer,6,10.514281907118857
+ETTm1,43,Static Residual Calibration,iTransformer,6,10.200675441883504
+ETTm1,43,HARC-Base,iTransformer,6,3.9962149569764733
+ETTm1,43,HARC-Horizon,iTransformer,6,65.7924592550844
+ETTm1,43,HARC-Full,iTransformer,6,64.89170463662595
+ETTm1,44,Best Single,DLinear,1,0.0024218549951910973
+ETTm1,44,Equal Average,DLinear,6,0.3041533166542649
+ETTm1,44,Static Stacking,DLinear,6,4.400160045363009
+ETTm1,44,Online Error Weighting,DLinear,6,10.098420236259699
+ETTm1,44,Static Residual Calibration,DLinear,6,5.407497425563633
+ETTm1,44,HARC-Base,DLinear,6,2.091126287356019
+ETTm1,44,HARC-Horizon,DLinear,6,60.59611252788454
+ETTm1,44,HARC-Full,DLinear,6,42.310668766498566
+ETTm2,42,Best Single,PatchTST,1,0.004158916883170605
+ETTm2,42,Equal Average,PatchTST,6,0.5108682252466679
+ETTm2,42,Static Stacking,PatchTST,6,7.000083288177848
+ETTm2,42,Online Error Weighting,PatchTST,6,10.800034312531352
+ETTm2,42,Static Residual Calibration,PatchTST,6,16.094270677305758
+ETTm2,42,HARC-Base,PatchTST,6,6.290374372154474
+ETTm2,42,HARC-Horizon,PatchTST,6,114.20305304508656
+ETTm2,42,HARC-Full,PatchTST,6,119.81305722612888
+ETTm2,43,Best Single,PatchTST,1,0.0025777751579880714
+ETTm2,43,Equal Average,PatchTST,6,0.5092769507318735
+ETTm2,43,Static Stacking,PatchTST,6,4.994423049502075
+ETTm2,43,Online Error Weighting,PatchTST,6,8.898472981527448
+ETTm2,43,Static Residual Calibration,PatchTST,6,8.89149749558419
+ETTm2,43,HARC-Base,PatchTST,6,3.4101300295442343
+ETTm2,43,HARC-Horizon,PatchTST,6,49.99447403103113
+ETTm2,43,HARC-Full,PatchTST,6,60.505714083090425
+ETTm2,44,Best Single,PatchTST,1,0.0027848295867443085
+ETTm2,44,Equal Average,PatchTST,6,0.29044001642614603
+ETTm2,44,Static Stacking,PatchTST,6,3.7013940485194325
+ETTm2,44,Online Error Weighting,PatchTST,6,10.299942322075367
+ETTm2,44,Static Residual Calibration,PatchTST,6,14.391627237200737
+ETTm2,44,HARC-Base,PatchTST,6,7.202098201960325
+ETTm2,44,HARC-Horizon,PatchTST,6,54.99650405626744
+ETTm2,44,HARC-Full,PatchTST,6,46.30775478016585
+Electricity,42,Best Single,iTransformer,1,0.29965181183069944
+Electricity,42,Equal Average,iTransformer,6,5.290392109192908
+Electricity,42,Static Stacking,iTransformer,6,7.006165489554405
+Electricity,42,Online Error Weighting,iTransformer,6,10.299047532491386
+Electricity,42,Static Residual Calibration,iTransformer,6,12.507639710791409
+Electricity,42,HARC-Base,iTransformer,6,8.600697024725378
+Electricity,42,HARC-Horizon,iTransformer,6,32.28172570839524
+Electricity,42,HARC-Full,iTransformer,6,30.41716369986534
+Electricity,43,Best Single,iTransformer,1,0.1428183177486062
+Electricity,43,Equal Average,iTransformer,6,2.096234893426299
+Electricity,43,Static Stacking,iTransformer,6,3.117102090269327
+Electricity,43,Online Error Weighting,iTransformer,6,4.77177897375077
+Electricity,43,Static Residual Calibration,iTransformer,6,5.998067115433514
+Electricity,43,HARC-Base,iTransformer,6,3.677166845649481
+Electricity,43,HARC-Horizon,iTransformer,6,17.37617500219494
+Electricity,43,HARC-Full,iTransformer,6,20.863128217868507
+Electricity,44,Best Single,iTransformer,1,0.28303978871554136
+Electricity,44,Equal Average,iTransformer,6,2.38984895683825
+Electricity,44,Static Stacking,iTransformer,6,3.929806936532259
+Electricity,44,Online Error Weighting,iTransformer,6,5.873741787858307
+Electricity,44,Static Residual Calibration,iTransformer,6,16.49885789770633
+Electricity,44,HARC-Base,iTransformer,6,11.109161515720189
+Electricity,44,HARC-Horizon,iTransformer,6,30.814578005112708
+Electricity,44,HARC-Full,iTransformer,6,25.10092500038445
+Traffic,42,Best Single,iTransformer,1,0.49122641421854496
+Traffic,42,Equal Average,iTransformer,6,5.3085719821974635
+Traffic,42,Static Stacking,iTransformer,6,16.583653254434466
+Traffic,42,Online Error Weighting,iTransformer,6,12.218859707005322
+Traffic,42,Static Residual Calibration,iTransformer,6,28.68559777829796
+Traffic,42,HARC-Base,iTransformer,6,22.3915897263214
+Traffic,42,HARC-Horizon,iTransformer,6,42.71482158545405
+Traffic,42,HARC-Full,iTransformer,6,36.412668496370316
+Traffic,43,Best Single,iTransformer,1,0.400711209513247
+Traffic,43,Equal Average,iTransformer,6,4.983424541540444
+Traffic,43,Static Stacking,iTransformer,6,17.699096955358982
+Traffic,43,Online Error Weighting,iTransformer,6,9.017572198994458
+Traffic,43,Static Residual Calibration,iTransformer,6,24.780545870773494
+Traffic,43,HARC-Base,iTransformer,6,22.199009022675455
+Traffic,43,HARC-Horizon,iTransformer,6,32.42376069910824
+Traffic,43,HARC-Full,iTransformer,6,36.3717732289806
+Traffic,44,Best Single,iTransformer,1,0.3148967679589987
+Traffic,44,Equal Average,iTransformer,6,3.563738277181983
+Traffic,44,Static Stacking,iTransformer,6,15.204837394878268
+Traffic,44,Online Error Weighting,iTransformer,6,10.137604129500687
+Traffic,44,Static Residual Calibration,iTransformer,6,24.654058854095638
+Traffic,44,HARC-Base,iTransformer,6,21.01182691194117
+Traffic,44,HARC-Horizon,iTransformer,6,27.826354360207915
+Traffic,44,HARC-Full,iTransformer,6,38.48224539216608

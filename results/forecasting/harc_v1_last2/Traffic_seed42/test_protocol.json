@@ -1,0 +1,20 @@
+{
+  "calibration": "all validation windows",
+  "evaluation": "official test split",
+  "feedback": "delayed horizon-group feedback within test",
+  "datasets": [
+    "Traffic"
+  ],
+  "seeds": [
+    42
+  ],
+  "models": [
+    "DLinear",
+    "PatchTST",
+    "TCN",
+    "iTransformer",
+    "TimeMixer",
+    "SegRNN"
+  ],
+  "elapsed_seconds": 699.9718883037567
+}
